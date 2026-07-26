@@ -5,35 +5,35 @@
   "classification": "PUBLIC_SANITIZED_LOCALIZED_RUNTIME_MEDIA",
   "metadata_stripped": true,
   "release": {
-    "package_version": "1.0.4",
-    "release_tag": "pf07-v1.0.4",
-    "immutable_predecessor_tag": "pf07-v1.0.3",
-    "source_commit": "3ab195a72af7383698ced83e796d60dfbc3a9712",
-    "source_tree": "39079100db261f320263c3ce798eadb3c324ef64",
-    "package_build_id": "pf07-build-7fefca73ae30774c9a09",
-    "artifact_set_sha256": "1588245baf12bccdf701d61f04148dba6c02a84dbef21ee6fbee29b2a2b7aac4",
-    "linux_package_filename": "pf07-linux-x86_64-1.0.4.tar.gz",
-    "linux_package_sha256": "d1fdcf853e543f9b9ac8a873be030454bdff4358b2251343ef5860e67e39f114",
-    "linux_package_manifest_sha256": "cd20448ac0fb53be2b745d815429bd5452f543614e2f0f74c9d3546325b82429",
-    "release_url": "https://github.com/Cetacean916/oddroom-woo-orderops/releases/tag/pf07-v1.0.4",
+    "package_version": "1.0.5",
+    "release_tag": "pf07-v1.0.5",
+    "immutable_predecessor_tag": "pf07-v1.0.4",
+    "source_commit": "a456592adf9cdeca75b7332cc916265034267c8b",
+    "source_tree": "980c7363c3c21dccad73291882043029ce2c93be",
+    "package_build_id": "pf07-build-900537cb1491a0566633",
+    "artifact_set_sha256": "ffee8baab962b8e2542b176a993d2b65300ecb63f3bbdd7d98a549b4670e7dd5",
+    "linux_package_filename": "pf07-linux-x86_64-1.0.5.tar.gz",
+    "linux_package_sha256": "e6c2634c43edc3d533fc9a1bec9e2704380c5bd3909a5f2b2b6a5b410b18982b",
+    "linux_package_manifest_sha256": "c6c40d52df8d40d45b5894f65f953e2758d6c3b523b17e6c9bf5295bd413128d",
+    "release_url": "https://github.com/Cetacean916/oddroom-woo-orderops/releases/tag/pf07-v1.0.5",
     "publication_state": "PUBLIC_PACKAGE_RELEASE_ACTIVE"
   },
   "execution_proof": {
     "file": "assets/media/pf07/execution-proof.json",
-    "sha256": "13ee5965a12e68ea2db9c82253d8d4de86ec0dd6a0f91b7d8fe9ad41734aa8ec"
+    "sha256": "2e60da29c61eaa9171977674e216d0d87c57197b0f60f51aecba487dbbba4c8c"
   },
   "capture_authorities": {
     "still_capture": {
-      "file": "assets/media/pf07/provenance/capture-final-stills.mjs",
-      "sha256": "20ec5ff2e02c25192f9e9d655be618961fc59ceb270362e9aeb939940b4d585f"
+      "file": "assets/media/pf07/provenance/capture-current-ui-1.0.5.mjs",
+      "sha256": "84210347d209078c727801bbff0822850f7a6d1a96309c42d788c8835160ed79"
     },
     "localized_recording": {
       "file": "assets/media/pf07/provenance/record-public-media.mjs",
-      "sha256": "e41bb86c312d1b66ab0092047d6f2866dba62ed0ab22c36c3df5ffe17a447a9b"
+      "sha256": "70088d518619dc4de3d39823e081111c639b94659f7a8700ff5af844eb4b8d09"
     },
     "guided_recording": {
       "file": "assets/media/pf07/provenance/record-guided-service-tour.mjs",
-      "sha256": "97efc2e1b59cc968ac2ce45be8bbf257eddcef68eca06c3ab8fec244994dfe7a"
+      "sha256": "9c4a3f9393c5c700eab0c5271343ef094c91ec5761a7ce901e0f80845bb5119e"
     }
   },
   "exact_asset_count": 24,
@@ -51,7 +51,7 @@
       "role": "guided_overview",
       "outcome": "full_storefront_checkout_and_operator_tour",
       "capture_authority": "assets/media/pf07/provenance/record-guided-service-tour.mjs",
-      "capture_authority_sha256": "97efc2e1b59cc968ac2ce45be8bbf257eddcef68eca06c3ab8fec244994dfe7a",
+      "capture_authority_sha256": "9c4a3f9393c5c700eab0c5271343ef094c91ec5761a7ce901e0f80845bb5119e",
       "continuous_runtime_capture": true,
       "time_compression": false,
       "metadata_stripped": true,
@@ -59,9 +59,9 @@
       "pixel_format": "yuv420p",
       "width": 1440,
       "height": 900,
-      "duration_seconds": 85.8,
-      "bytes": 9524357,
-      "sha256": "e07a6bb13319ab16dea68105e624c760dda68d729c23cbef327d7671926dba44"
+      "duration_seconds": 86.04,
+      "bytes": 9401783,
+      "sha256": "aa643e434c70104d31e232c8684451911ca67a11f231c942fc771cd77880a3fe"
     },
     {
       "asset_id": "PF07-POSTER-KO-GUIDED_OVERVIEW",
@@ -72,7 +72,7 @@
       "role": "guided_overview",
       "outcome": "full_storefront_checkout_and_operator_tour",
       "capture_authority": "assets/media/pf07/provenance/record-guided-service-tour.mjs",
-      "capture_authority_sha256": "97efc2e1b59cc968ac2ce45be8bbf257eddcef68eca06c3ab8fec244994dfe7a",
+      "capture_authority_sha256": "9c4a3f9393c5c700eab0c5271343ef094c91ec5761a7ce901e0f80845bb5119e",
       "continuous_runtime_capture": true,
       "time_compression": false,
       "metadata_stripped": true,
@@ -92,13 +92,13 @@
       "role": "guided_overview",
       "outcome": "full_storefront_checkout_and_operator_tour",
       "capture_authority": "assets/media/pf07/provenance/record-guided-service-tour.mjs",
-      "capture_authority_sha256": "97efc2e1b59cc968ac2ce45be8bbf257eddcef68eca06c3ab8fec244994dfe7a",
+      "capture_authority_sha256": "9c4a3f9393c5c700eab0c5271343ef094c91ec5761a7ce901e0f80845bb5119e",
       "continuous_runtime_capture": true,
       "time_compression": false,
       "metadata_stripped": true,
       "source_video": "assets/media/pf07/videos/ko/guided-overview.mp4",
       "bytes": 652,
-      "sha256": "5b59034f90abb129628847709d398adb39438287df90e255c47de4b9d718fee2"
+      "sha256": "769770885214088cc22a793a139cf36067a3873c658bf1c8d58d6aca1356a8c2"
     },
     {
       "asset_id": "PF07-TIMELINE-KO-GUIDED_OVERVIEW",
@@ -110,13 +110,13 @@
       "role": "guided_overview",
       "outcome": "full_storefront_checkout_and_operator_tour",
       "capture_authority": "assets/media/pf07/provenance/record-guided-service-tour.mjs",
-      "capture_authority_sha256": "97efc2e1b59cc968ac2ce45be8bbf257eddcef68eca06c3ab8fec244994dfe7a",
+      "capture_authority_sha256": "9c4a3f9393c5c700eab0c5271343ef094c91ec5761a7ce901e0f80845bb5119e",
       "continuous_runtime_capture": true,
       "time_compression": false,
       "metadata_stripped": true,
       "source_video": "assets/media/pf07/videos/ko/guided-overview.mp4",
       "bytes": 1260,
-      "sha256": "8735726ff232ae72d9b2f8438b79bcd9cba47e9be9da06eb4acbc56ed7a172f4"
+      "sha256": "32d4ee57310d1e59d3d985ae2e5e0405b44b63bf442916e71feff80b5691a0cd"
     },
     {
       "asset_id": "PF07-VIDEO-KO-PURCHASE_DELIVERY",
@@ -127,7 +127,7 @@
       "role": "purchase_delivery",
       "outcome": "product_selection_to_completed_order_handoff",
       "capture_authority": "assets/media/pf07/provenance/record-public-media.mjs",
-      "capture_authority_sha256": "e41bb86c312d1b66ab0092047d6f2866dba62ed0ab22c36c3df5ffe17a447a9b",
+      "capture_authority_sha256": "70088d518619dc4de3d39823e081111c639b94659f7a8700ff5af844eb4b8d09",
       "continuous_runtime_capture": true,
       "time_compression": false,
       "metadata_stripped": true,
@@ -135,9 +135,9 @@
       "pixel_format": "yuv420p",
       "width": 1280,
       "height": 720,
-      "duration_seconds": 62,
-      "bytes": 1040273,
-      "sha256": "b99b1418ba59355f21856a80b5e68432f769fc1fedc703cbbb0929869770f16a"
+      "duration_seconds": 62.067,
+      "bytes": 1052770,
+      "sha256": "5ab96329e72d68b68b3a80bf83829ed75b941f238c881f2e59f44a28b5c09ceb"
     },
     {
       "asset_id": "PF07-POSTER-KO-PURCHASE_DELIVERY",
@@ -148,15 +148,15 @@
       "role": "purchase_delivery",
       "outcome": "product_selection_to_completed_order_handoff",
       "capture_authority": "assets/media/pf07/provenance/record-public-media.mjs",
-      "capture_authority_sha256": "e41bb86c312d1b66ab0092047d6f2866dba62ed0ab22c36c3df5ffe17a447a9b",
+      "capture_authority_sha256": "70088d518619dc4de3d39823e081111c639b94659f7a8700ff5af844eb4b8d09",
       "continuous_runtime_capture": true,
       "time_compression": false,
       "metadata_stripped": true,
       "source_video": "assets/media/pf07/videos/ko/purchase-delivery.mp4",
       "width": 1440,
       "height": 1000,
-      "bytes": 140503,
-      "sha256": "274aad8ee02d4de161f1cc09dbcfef302ac766d1ea178b8b2ce3bdcfb0e49bfc"
+      "bytes": 139401,
+      "sha256": "19cb86e823ffaf2c4473aeead84521cac84b595186665b32d07e2826735313cb"
     },
     {
       "asset_id": "PF07-CAPTIONS-KO-PURCHASE_DELIVERY",
@@ -168,13 +168,13 @@
       "role": "purchase_delivery",
       "outcome": "product_selection_to_completed_order_handoff",
       "capture_authority": "assets/media/pf07/provenance/record-public-media.mjs",
-      "capture_authority_sha256": "e41bb86c312d1b66ab0092047d6f2866dba62ed0ab22c36c3df5ffe17a447a9b",
+      "capture_authority_sha256": "70088d518619dc4de3d39823e081111c639b94659f7a8700ff5af844eb4b8d09",
       "continuous_runtime_capture": true,
       "time_compression": false,
       "metadata_stripped": true,
       "source_video": "assets/media/pf07/videos/ko/purchase-delivery.mp4",
       "bytes": 596,
-      "sha256": "f072c9b54bb8357d1b5743ac1976081ea0a27c0a25b8fade306fa01360189d15"
+      "sha256": "d3c5a78ac6865e68efad1a9cc60d365a4719a6dc9d4f38070d4f66e3729cce9b"
     },
     {
       "asset_id": "PF07-TIMELINE-KO-PURCHASE_DELIVERY",
@@ -186,13 +186,13 @@
       "role": "purchase_delivery",
       "outcome": "product_selection_to_completed_order_handoff",
       "capture_authority": "assets/media/pf07/provenance/record-public-media.mjs",
-      "capture_authority_sha256": "e41bb86c312d1b66ab0092047d6f2866dba62ed0ab22c36c3df5ffe17a447a9b",
+      "capture_authority_sha256": "70088d518619dc4de3d39823e081111c639b94659f7a8700ff5af844eb4b8d09",
       "continuous_runtime_capture": true,
       "time_compression": false,
       "metadata_stripped": true,
       "source_video": "assets/media/pf07/videos/ko/purchase-delivery.mp4",
-      "bytes": 2100,
-      "sha256": "ec8e9682199289774e65c47fe4dcac84ad6216e88b28d8ae3823b755366a2e29"
+      "bytes": 2126,
+      "sha256": "60966ccfde861439a1022487ffb0fbb31d3befa5805d44489934fb0b3de26a05"
     },
     {
       "asset_id": "PF07-VIDEO-KO-FAILURE_RECOVERY",
@@ -203,7 +203,7 @@
       "role": "failure_recovery",
       "outcome": "failed_order_to_manual_retry_and_recovered",
       "capture_authority": "assets/media/pf07/provenance/record-public-media.mjs",
-      "capture_authority_sha256": "e41bb86c312d1b66ab0092047d6f2866dba62ed0ab22c36c3df5ffe17a447a9b",
+      "capture_authority_sha256": "70088d518619dc4de3d39823e081111c639b94659f7a8700ff5af844eb4b8d09",
       "continuous_runtime_capture": true,
       "time_compression": false,
       "metadata_stripped": true,
@@ -211,9 +211,9 @@
       "pixel_format": "yuv420p",
       "width": 1280,
       "height": 720,
-      "duration_seconds": 24.567,
-      "bytes": 233310,
-      "sha256": "d611ba69cc17bee9e437486f68f998812f1da8bf9882e16947c15a40fe4f549b"
+      "duration_seconds": 25.067,
+      "bytes": 281685,
+      "sha256": "cb9e36cf7d3122d74ece063badb1dd77974cd5698126cadf80338667068c0500"
     },
     {
       "asset_id": "PF07-POSTER-KO-FAILURE_RECOVERY",
@@ -224,15 +224,15 @@
       "role": "failure_recovery",
       "outcome": "failed_order_to_manual_retry_and_recovered",
       "capture_authority": "assets/media/pf07/provenance/record-public-media.mjs",
-      "capture_authority_sha256": "e41bb86c312d1b66ab0092047d6f2866dba62ed0ab22c36c3df5ffe17a447a9b",
+      "capture_authority_sha256": "70088d518619dc4de3d39823e081111c639b94659f7a8700ff5af844eb4b8d09",
       "continuous_runtime_capture": true,
       "time_compression": false,
       "metadata_stripped": true,
       "source_video": "assets/media/pf07/videos/ko/failure-recovery.mp4",
       "width": 1440,
       "height": 1000,
-      "bytes": 143491,
-      "sha256": "dbdb2817d9de761e39baa64269c4893718b0c3d687c74778f423e40855ce28a9"
+      "bytes": 141808,
+      "sha256": "d2b8d33b8c3eb64b5a61b39e5e61d839d40c125e48592dbc6fc8fe6d2817d6c9"
     },
     {
       "asset_id": "PF07-CAPTIONS-KO-FAILURE_RECOVERY",
@@ -244,13 +244,13 @@
       "role": "failure_recovery",
       "outcome": "failed_order_to_manual_retry_and_recovered",
       "capture_authority": "assets/media/pf07/provenance/record-public-media.mjs",
-      "capture_authority_sha256": "e41bb86c312d1b66ab0092047d6f2866dba62ed0ab22c36c3df5ffe17a447a9b",
+      "capture_authority_sha256": "70088d518619dc4de3d39823e081111c639b94659f7a8700ff5af844eb4b8d09",
       "continuous_runtime_capture": true,
       "time_compression": false,
       "metadata_stripped": true,
       "source_video": "assets/media/pf07/videos/ko/failure-recovery.mp4",
       "bytes": 382,
-      "sha256": "d732c8ab5999d128cec9692fe21215d2be520e45cd506d15d8591e35559d1201"
+      "sha256": "439244841ce8ca1fe537751614080ea993519f73759399083fb871b52a655cbc"
     },
     {
       "asset_id": "PF07-TIMELINE-KO-FAILURE_RECOVERY",
@@ -262,13 +262,13 @@
       "role": "failure_recovery",
       "outcome": "failed_order_to_manual_retry_and_recovered",
       "capture_authority": "assets/media/pf07/provenance/record-public-media.mjs",
-      "capture_authority_sha256": "e41bb86c312d1b66ab0092047d6f2866dba62ed0ab22c36c3df5ffe17a447a9b",
+      "capture_authority_sha256": "70088d518619dc4de3d39823e081111c639b94659f7a8700ff5af844eb4b8d09",
       "continuous_runtime_capture": true,
       "time_compression": false,
       "metadata_stripped": true,
       "source_video": "assets/media/pf07/videos/ko/failure-recovery.mp4",
-      "bytes": 1504,
-      "sha256": "612eaef547320a942460daad1ee3a8ba70d28bd002c4df8d8b8c02886a92d366"
+      "bytes": 1528,
+      "sha256": "2a02413c33a9ad04bf857c859c9273b6766a41802ac8b1de3efc36407a87a9e7"
     },
     {
       "asset_id": "PF07-VIDEO-EN-GUIDED_OVERVIEW",
@@ -279,7 +279,7 @@
       "role": "guided_overview",
       "outcome": "full_storefront_checkout_and_operator_tour",
       "capture_authority": "assets/media/pf07/provenance/record-guided-service-tour.mjs",
-      "capture_authority_sha256": "97efc2e1b59cc968ac2ce45be8bbf257eddcef68eca06c3ab8fec244994dfe7a",
+      "capture_authority_sha256": "9c4a3f9393c5c700eab0c5271343ef094c91ec5761a7ce901e0f80845bb5119e",
       "continuous_runtime_capture": true,
       "time_compression": false,
       "metadata_stripped": true,
@@ -287,9 +287,9 @@
       "pixel_format": "yuv420p",
       "width": 1440,
       "height": 900,
-      "duration_seconds": 85.76,
-      "bytes": 10422754,
-      "sha256": "f5191de87516cbce74d422a0f5e71085c70f420e605d59b10c829fec813556dd"
+      "duration_seconds": 86,
+      "bytes": 10576366,
+      "sha256": "6b22813d0f68235f122ed3e54a068f325f051b27951c71fdf7d6e7e8d7f2da55"
     },
     {
       "asset_id": "PF07-POSTER-EN-GUIDED_OVERVIEW",
@@ -300,7 +300,7 @@
       "role": "guided_overview",
       "outcome": "full_storefront_checkout_and_operator_tour",
       "capture_authority": "assets/media/pf07/provenance/record-guided-service-tour.mjs",
-      "capture_authority_sha256": "97efc2e1b59cc968ac2ce45be8bbf257eddcef68eca06c3ab8fec244994dfe7a",
+      "capture_authority_sha256": "9c4a3f9393c5c700eab0c5271343ef094c91ec5761a7ce901e0f80845bb5119e",
       "continuous_runtime_capture": true,
       "time_compression": false,
       "metadata_stripped": true,
@@ -320,13 +320,13 @@
       "role": "guided_overview",
       "outcome": "full_storefront_checkout_and_operator_tour",
       "capture_authority": "assets/media/pf07/provenance/record-guided-service-tour.mjs",
-      "capture_authority_sha256": "97efc2e1b59cc968ac2ce45be8bbf257eddcef68eca06c3ab8fec244994dfe7a",
+      "capture_authority_sha256": "9c4a3f9393c5c700eab0c5271343ef094c91ec5761a7ce901e0f80845bb5119e",
       "continuous_runtime_capture": true,
       "time_compression": false,
       "metadata_stripped": true,
       "source_video": "assets/media/pf07/videos/en/guided-overview.mp4",
       "bytes": 593,
-      "sha256": "e29dfd2e645eababe357c9a7e134a095ab4479f4b319b91aab82600d51fc432d"
+      "sha256": "b710f8afb38841fe57285a21686ecea8b5735c9f51715c25fc53b6db581d3dba"
     },
     {
       "asset_id": "PF07-TIMELINE-EN-GUIDED_OVERVIEW",
@@ -338,13 +338,13 @@
       "role": "guided_overview",
       "outcome": "full_storefront_checkout_and_operator_tour",
       "capture_authority": "assets/media/pf07/provenance/record-guided-service-tour.mjs",
-      "capture_authority_sha256": "97efc2e1b59cc968ac2ce45be8bbf257eddcef68eca06c3ab8fec244994dfe7a",
+      "capture_authority_sha256": "9c4a3f9393c5c700eab0c5271343ef094c91ec5761a7ce901e0f80845bb5119e",
       "continuous_runtime_capture": true,
       "time_compression": false,
       "metadata_stripped": true,
       "source_video": "assets/media/pf07/videos/en/guided-overview.mp4",
-      "bytes": 1201,
-      "sha256": "d11903cab454864729e264210eca6fc2e9a9b5b92614a9cd57559a219a480986"
+      "bytes": 1200,
+      "sha256": "4458b6b53b29429f6f3d1649e1033527a44a9c92047dfa87581e2f0bb7d01599"
     },
     {
       "asset_id": "PF07-VIDEO-EN-PURCHASE_DELIVERY",
@@ -355,7 +355,7 @@
       "role": "purchase_delivery",
       "outcome": "product_selection_to_completed_order_handoff",
       "capture_authority": "assets/media/pf07/provenance/record-public-media.mjs",
-      "capture_authority_sha256": "e41bb86c312d1b66ab0092047d6f2866dba62ed0ab22c36c3df5ffe17a447a9b",
+      "capture_authority_sha256": "70088d518619dc4de3d39823e081111c639b94659f7a8700ff5af844eb4b8d09",
       "continuous_runtime_capture": true,
       "time_compression": false,
       "metadata_stripped": true,
@@ -363,9 +363,9 @@
       "pixel_format": "yuv420p",
       "width": 1280,
       "height": 720,
-      "duration_seconds": 62,
-      "bytes": 1202253,
-      "sha256": "d885514006e5db30446595535793e26f203114dfe036fd6dba6d66b3657b7ac3"
+      "duration_seconds": 61.967,
+      "bytes": 1219112,
+      "sha256": "7b85d37226c330db5728a03a3ec7d72065afa54b21fa934b34f8e3172f3e7fc1"
     },
     {
       "asset_id": "PF07-POSTER-EN-PURCHASE_DELIVERY",
@@ -376,15 +376,15 @@
       "role": "purchase_delivery",
       "outcome": "product_selection_to_completed_order_handoff",
       "capture_authority": "assets/media/pf07/provenance/record-public-media.mjs",
-      "capture_authority_sha256": "e41bb86c312d1b66ab0092047d6f2866dba62ed0ab22c36c3df5ffe17a447a9b",
+      "capture_authority_sha256": "70088d518619dc4de3d39823e081111c639b94659f7a8700ff5af844eb4b8d09",
       "continuous_runtime_capture": true,
       "time_compression": false,
       "metadata_stripped": true,
       "source_video": "assets/media/pf07/videos/en/purchase-delivery.mp4",
       "width": 1440,
       "height": 1000,
-      "bytes": 191135,
-      "sha256": "031f65de8a2f568edf35c7e38e7cacd5a9de10b73bc901326e5550200d2c0d20"
+      "bytes": 189650,
+      "sha256": "bb6ce30126270f6245c61cd62f8c7a06a27cb3ecd7d22f9c085d04c0bbc001d7"
     },
     {
       "asset_id": "PF07-CAPTIONS-EN-PURCHASE_DELIVERY",
@@ -396,13 +396,13 @@
       "role": "purchase_delivery",
       "outcome": "product_selection_to_completed_order_handoff",
       "capture_authority": "assets/media/pf07/provenance/record-public-media.mjs",
-      "capture_authority_sha256": "e41bb86c312d1b66ab0092047d6f2866dba62ed0ab22c36c3df5ffe17a447a9b",
+      "capture_authority_sha256": "70088d518619dc4de3d39823e081111c639b94659f7a8700ff5af844eb4b8d09",
       "continuous_runtime_capture": true,
       "time_compression": false,
       "metadata_stripped": true,
       "source_video": "assets/media/pf07/videos/en/purchase-delivery.mp4",
       "bytes": 576,
-      "sha256": "3176011084f8b1d3e0d34bc09341a511acb2ff4e9271032b4b55e660f1078a39"
+      "sha256": "9fb7246d77d4390d29d803056bea5901b96a401f979cbca0fc96cf8060c21c1d"
     },
     {
       "asset_id": "PF07-TIMELINE-EN-PURCHASE_DELIVERY",
@@ -414,13 +414,13 @@
       "role": "purchase_delivery",
       "outcome": "product_selection_to_completed_order_handoff",
       "capture_authority": "assets/media/pf07/provenance/record-public-media.mjs",
-      "capture_authority_sha256": "e41bb86c312d1b66ab0092047d6f2866dba62ed0ab22c36c3df5ffe17a447a9b",
+      "capture_authority_sha256": "70088d518619dc4de3d39823e081111c639b94659f7a8700ff5af844eb4b8d09",
       "continuous_runtime_capture": true,
       "time_compression": false,
       "metadata_stripped": true,
       "source_video": "assets/media/pf07/videos/en/purchase-delivery.mp4",
-      "bytes": 2082,
-      "sha256": "cd84762bf9b139b540f6b6b6e9cb642784e8893692817d01c7b2872dd5e9b470"
+      "bytes": 2106,
+      "sha256": "699c640154544b4bda919145488ad47487a7c760efca101532b32a2d547c05a0"
     },
     {
       "asset_id": "PF07-VIDEO-EN-FAILURE_RECOVERY",
@@ -431,7 +431,7 @@
       "role": "failure_recovery",
       "outcome": "failed_order_to_manual_retry_and_recovered",
       "capture_authority": "assets/media/pf07/provenance/record-public-media.mjs",
-      "capture_authority_sha256": "e41bb86c312d1b66ab0092047d6f2866dba62ed0ab22c36c3df5ffe17a447a9b",
+      "capture_authority_sha256": "70088d518619dc4de3d39823e081111c639b94659f7a8700ff5af844eb4b8d09",
       "continuous_runtime_capture": true,
       "time_compression": false,
       "metadata_stripped": true,
@@ -439,9 +439,9 @@
       "pixel_format": "yuv420p",
       "width": 1280,
       "height": 720,
-      "duration_seconds": 25.433,
-      "bytes": 341286,
-      "sha256": "0aee7ddd90c73238cffaa7ad74b5d58f6e0b64d024a47d1e07c3e260495dddec"
+      "duration_seconds": 25.267,
+      "bytes": 324916,
+      "sha256": "510740d29c5b5349bdcb0383294fd405ccf4ee52004596e1e291b3afbd644caa"
     },
     {
       "asset_id": "PF07-POSTER-EN-FAILURE_RECOVERY",
@@ -452,15 +452,15 @@
       "role": "failure_recovery",
       "outcome": "failed_order_to_manual_retry_and_recovered",
       "capture_authority": "assets/media/pf07/provenance/record-public-media.mjs",
-      "capture_authority_sha256": "e41bb86c312d1b66ab0092047d6f2866dba62ed0ab22c36c3df5ffe17a447a9b",
+      "capture_authority_sha256": "70088d518619dc4de3d39823e081111c639b94659f7a8700ff5af844eb4b8d09",
       "continuous_runtime_capture": true,
       "time_compression": false,
       "metadata_stripped": true,
       "source_video": "assets/media/pf07/videos/en/failure-recovery.mp4",
       "width": 1440,
       "height": 1000,
-      "bytes": 191703,
-      "sha256": "0fed401cc6c0c293ffb48bd786cf47fe6520dad562ea720ba77d008184134d58"
+      "bytes": 193404,
+      "sha256": "7f9ae5bf7211682241ab54d76ef02e5144a4ed7a3bc58537a3322b44578dc280"
     },
     {
       "asset_id": "PF07-CAPTIONS-EN-FAILURE_RECOVERY",
@@ -472,13 +472,13 @@
       "role": "failure_recovery",
       "outcome": "failed_order_to_manual_retry_and_recovered",
       "capture_authority": "assets/media/pf07/provenance/record-public-media.mjs",
-      "capture_authority_sha256": "e41bb86c312d1b66ab0092047d6f2866dba62ed0ab22c36c3df5ffe17a447a9b",
+      "capture_authority_sha256": "70088d518619dc4de3d39823e081111c639b94659f7a8700ff5af844eb4b8d09",
       "continuous_runtime_capture": true,
       "time_compression": false,
       "metadata_stripped": true,
       "source_video": "assets/media/pf07/videos/en/failure-recovery.mp4",
       "bytes": 368,
-      "sha256": "7c94b90e7cffd5cafc755a24129d63998c83236095293cd598210a8af310d546"
+      "sha256": "753570bcf696ca968b8d1776289cb962b30f8efb9ed5b1fa189d74b7dc6db1c9"
     },
     {
       "asset_id": "PF07-TIMELINE-EN-FAILURE_RECOVERY",
@@ -490,13 +490,13 @@
       "role": "failure_recovery",
       "outcome": "failed_order_to_manual_retry_and_recovered",
       "capture_authority": "assets/media/pf07/provenance/record-public-media.mjs",
-      "capture_authority_sha256": "e41bb86c312d1b66ab0092047d6f2866dba62ed0ab22c36c3df5ffe17a447a9b",
+      "capture_authority_sha256": "70088d518619dc4de3d39823e081111c639b94659f7a8700ff5af844eb4b8d09",
       "continuous_runtime_capture": true,
       "time_compression": false,
       "metadata_stripped": true,
       "source_video": "assets/media/pf07/videos/en/failure-recovery.mp4",
-      "bytes": 1490,
-      "sha256": "82484d095e289a6ee2548574867c6b87fb2aa45f187991a634aea5c63fa6646a"
+      "bytes": 1515,
+      "sha256": "902395c035f490f6d6a658d5e68c547e7d7f4457475c6410899454295a93b3ab"
     }
   ]
 }

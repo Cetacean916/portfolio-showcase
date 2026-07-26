@@ -1,9 +1,9 @@
 {
   "schema": "pf07.guided-service-tour.v1",
-  "package_version": "1.0.4",
+  "package_version": "1.0.5",
   "artifact_id": "pf07-linux-x86_64",
-  "build_id": "pf07-build-7fefca73ae30774c9a09",
-  "artifact_manifest_sha256": "cd20448ac0fb53be2b745d815429bd5452f543614e2f0f74c9d3546325b82429",
+  "build_id": "pf07-build-900537cb1491a0566633",
+  "artifact_manifest_sha256": "c6c40d52df8d40d45b5894f65f953e2758d6c3b523b17e6c9bf5295bd413128d",
   "locale": "en_US",
   "viewport": {
     "width": 1440,
@@ -11,38 +11,38 @@
   },
   "full_content_view": true,
   "time_compression": false,
-  "total_seconds": 85.904,
+  "total_seconds": 86.091,
   "chapters": [
     {
       "seconds": 0,
       "label": "Start the store and order operation in one place."
     },
     {
-      "seconds": 6.855,
+      "seconds": 6.874,
       "label": "This is the store customers meet first."
     },
     {
-      "seconds": 28.207,
+      "seconds": 28.24,
       "label": "Compare the collection and choose a product."
     },
     {
-      "seconds": 35.569,
+      "seconds": 35.622,
       "label": "Review the selected product in full."
     },
     {
-      "seconds": 50.091,
+      "seconds": 50.195,
       "label": "Confirm the selection before ordering."
     },
     {
-      "seconds": 56.791,
+      "seconds": 56.875,
       "label": "Complete the order without personal data."
     },
     {
-      "seconds": 65.703,
+      "seconds": 65.905,
       "label": "The customer journey ends here."
     },
     {
-      "seconds": 71.854,
+      "seconds": 72.055,
       "label": "The operator now receives the order."
     }
   ]

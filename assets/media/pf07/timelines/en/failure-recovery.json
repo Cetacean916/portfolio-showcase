@@ -1,53 +1,53 @@
 {
   "schema": "pf07.focused-public-media.v1",
-  "package_version": "1.0.4",
+  "package_version": "1.0.5",
   "artifact_id": "pf07-linux-x86_64",
-  "build_id": "pf07-build-7fefca73ae30774c9a09",
-  "artifact_manifest_sha256": "cd20448ac0fb53be2b745d815429bd5452f543614e2f0f74c9d3546325b82429",
+  "build_id": "pf07-build-900537cb1491a0566633",
+  "artifact_manifest_sha256": "c6c40d52df8d40d45b5894f65f953e2758d6c3b523b17e6c9bf5295bd413128d",
   "locale": "en_US",
   "media_kind": "failure-recovery",
-  "total_seconds": 25.433,
+  "total_seconds": 25.267,
   "time_compression": false,
   "chapters": [
     {
       "event": "OUTBOX_PENDING",
-      "at_seconds": 1.307,
+      "at_seconds": 1.306,
       "observation": "status_pending",
       "label": "ORDER WAITING"
     },
     {
       "event": "FAILURE_WORKER_RUN",
-      "at_seconds": 3.114,
-      "observation": "visible_interrupted_processing",
+      "at_seconds": 3.113,
+      "observation": "visible_terminal_failure_worker_exit_zero",
       "label": "SIMULATED INTERRUPTION"
     },
     {
       "event": "FAILED",
-      "at_seconds": 6.883,
+      "at_seconds": 6.933,
       "observation": "operator_attention_visible",
       "label": "OPERATOR ATTENTION"
     },
     {
       "event": "NORMAL_SCENARIO",
-      "at_seconds": 15.675,
+      "at_seconds": 15.272,
       "observation": "normal_processing_restored",
       "label": "NORMAL PROCESSING RESTORED"
     },
     {
       "event": "MANUAL_RETRY",
-      "at_seconds": 18.817,
+      "at_seconds": 18.384,
       "observation": "manual_retry_scheduled",
       "label": "TRY AGAIN"
     },
     {
       "event": "RECOVERY_WORKER_RUN",
-      "at_seconds": 20.623,
-      "observation": "visible_recovery_processing",
+      "at_seconds": 20.19,
+      "observation": "visible_terminal_recovery_worker_exit_zero",
       "label": "PROCESSING RESUMES"
     },
     {
       "event": "RECOVERED",
-      "at_seconds": 24.484,
+      "at_seconds": 24.349,
       "observation": "status_recovered",
       "label": "RECOVERY COMPLETE"
     }
