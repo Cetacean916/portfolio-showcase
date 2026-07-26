@@ -1,0 +1,79 @@
+{
+  "schema": "pf07.focused-public-media.v1",
+  "package_version": "1.0.4",
+  "artifact_id": "pf07-linux-x86_64",
+  "build_id": "pf07-build-7fefca73ae30774c9a09",
+  "artifact_manifest_sha256": "cd20448ac0fb53be2b745d815429bd5452f543614e2f0f74c9d3546325b82429",
+  "locale": "ko_KR",
+  "media_kind": "purchase-delivery",
+  "total_seconds": 62,
+  "time_compression": false,
+  "chapters": [
+    {
+      "event": "LAUNCH_HUB",
+      "at_seconds": 1.308,
+      "observation": "package_hub_ready",
+      "label": "서비스 준비 완료"
+    },
+    {
+      "event": "LIVE_STOREFRONT",
+      "at_seconds": 8.035,
+      "observation": "home_visible",
+      "label": "상점 둘러보기"
+    },
+    {
+      "event": "SHOP_OPENED",
+      "at_seconds": 13.971,
+      "observation": "shop_visible",
+      "label": "제품 살펴보기"
+    },
+    {
+      "event": "PRODUCT_SELECTED",
+      "at_seconds": 17.981,
+      "observation": "product_page_visible",
+      "label": "제품 선택"
+    },
+    {
+      "event": "CART_READY",
+      "at_seconds": 23.4,
+      "observation": "cart_contains_product",
+      "label": "주문 전 확인"
+    },
+    {
+      "event": "CHECKOUT_INPUT",
+      "at_seconds": 27.345,
+      "observation": "synthetic_checkout_input_visible",
+      "label": "안전한 데모 주문"
+    },
+    {
+      "event": "ORDER_RECEIVED",
+      "at_seconds": 31.344,
+      "observation": "woocommerce_confirmation_visible",
+      "label": "주문 접수 완료"
+    },
+    {
+      "event": "OUTBOX_PENDING",
+      "at_seconds": 35.162,
+      "observation": "status_pending",
+      "label": "운영 목록에 도착"
+    },
+    {
+      "event": "WORKER_RUN",
+      "at_seconds": 38.47,
+      "observation": "visible_order_processing",
+      "label": "주문 처리"
+    },
+    {
+      "event": "ADMIN_COMPLETED",
+      "at_seconds": 42.497,
+      "observation": "status_completed",
+      "label": "처리 완료"
+    },
+    {
+      "event": "INTEGRATION_RESULT",
+      "at_seconds": 45.644,
+      "observation": "order_result_visible",
+      "label": "필요한 정보 전달 완료"
+    }
+  ]
+}

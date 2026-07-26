@@ -1,0 +1,49 @@
+{
+  "schema": "pf07.guided-service-tour.v1",
+  "package_version": "1.0.4",
+  "artifact_id": "pf07-linux-x86_64",
+  "build_id": "pf07-build-7fefca73ae30774c9a09",
+  "artifact_manifest_sha256": "cd20448ac0fb53be2b745d815429bd5452f543614e2f0f74c9d3546325b82429",
+  "locale": "en_US",
+  "viewport": {
+    "width": 1440,
+    "height": 900
+  },
+  "full_content_view": true,
+  "time_compression": false,
+  "total_seconds": 85.904,
+  "chapters": [
+    {
+      "seconds": 0,
+      "label": "Start the store and order operation in one place."
+    },
+    {
+      "seconds": 6.855,
+      "label": "This is the store customers meet first."
+    },
+    {
+      "seconds": 28.207,
+      "label": "Compare the collection and choose a product."
+    },
+    {
+      "seconds": 35.569,
+      "label": "Review the selected product in full."
+    },
+    {
+      "seconds": 50.091,
+      "label": "Confirm the selection before ordering."
+    },
+    {
+      "seconds": 56.791,
+      "label": "Complete the order without personal data."
+    },
+    {
+      "seconds": 65.703,
+      "label": "The customer journey ends here."
+    },
+    {
+      "seconds": 71.854,
+      "label": "The operator now receives the order."
+    }
+  ]
+}

@@ -285,7 +285,8 @@ button:disabled{cursor:wait;opacity:.72}
 
 .portfolio-hub .hub-hero h1 > span {
   display: inline-block;
-  white-space: nowrap;
+  white-space: normal;
+  word-break: keep-all;
 }
 
 .portfolio-hub .intro-copy > p:last-of-type {

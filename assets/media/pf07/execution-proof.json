@@ -1,79 +1,187 @@
 {
-  "schema": "pf07.localized-showcase-execution-proof.v2",
+  "schema_version": 3,
   "case_id": "pf07",
-  "classification": "PUBLIC_SANITIZED_EXECUTION_PROOF",
+  "classification": "PUBLIC_SANITIZED_DIRECT_RUNTIME_RECORD",
+  "recording_script": "assets/media/pf07/provenance/record-public-media.mjs",
+  "recording_script_sha256": "e41bb86c312d1b66ab0092047d6f2866dba62ed0ab22c36c3df5ffe17a447a9b",
   "metadata_stripped": true,
-  "release": {
-    "package_version": "1.0.3",
-    "release_tag": "pf07-v1.0.3",
-    "immutable_predecessor_tag": "pf07-v1.0.2",
-    "source_commit": "4085e87f5d221d36ba5a58e859f12806e4b10d36",
-    "source_tree": "214ee2e8773a1f6109641869f06a8d13d4cd5310",
-    "package_build_id": "pf07-build-c14f8fe0b8e95bea97bf",
-    "artifact_set_sha256": "74b458a861d51da2e681b1201f138527731a2b87cde38f2f5f47438b3d20833e",
-    "release_manifest_sha256": "2880647f7d40e98f6af0c53eefa392941d9af01cc2efb50bcf46fc54c0b41b89",
-    "linux_package_filename": "pf07-linux-x86_64-1.0.3.tar.gz",
-    "linux_package_sha256": "cd60c8b6b280f1347123262d4895b0fdf53e8d6de07eb59020d57fb8c4c67f2e",
-    "linux_package_manifest_sha256": "4507f33a5c79d8fdf019023fecbcffc8664c2e8078a1edbfd88b83d6d37e43aa"
-  },
-  "final_linux_package_preflight": "PASS",
-  "synthetic_checkout_window_prepared_via_wp_cli": true,
-  "exact_runtime_locale_count": 2,
-  "recording_proofs": {
-    "ko": {
-      "file": "assets/media/pf07/proof/ko-recording-proof.json",
-      "sha256": "6052a261e03c32243622598d49169f99a13ca1dc20024422156a16a0f54b317c",
-      "runtime_locale": "ko_KR",
-      "recording_script_sha256": "4932eae4bb4ff52070f89911b23d5285e893a7ae39996fce21a2d1ea05197f9d",
-      "purchase_video_sha256": "42af10a5d0e64f38fd0734e9805fc779664809d8a3afe6d7f0ce70df2d1c900d",
-      "recovery_video_sha256": "bd4e78e807edf6001cf1b1cfde4040d47e2ceea3054c768a4ec71795ac750b8f"
-    },
-    "en": {
-      "file": "assets/media/pf07/proof/en-recording-proof.json",
-      "sha256": "eaf1de410a3073d0aa200b2cfd00a29812ee6df53ebb246262a2b2591ed20d3f",
-      "runtime_locale": "en_US",
-      "recording_script_sha256": "389dbda276870c0cdc2f15a6d3951120f92bf466ad3cf07c101a1d4787fe96b5",
-      "purchase_video_sha256": "018b93e8e0fbc3a94113d7324488a581f8f2540cd74ceb6a9a02c5e512497b86",
-      "recovery_video_sha256": "5be4a28cc6e33ab6194f9ae265ce28a88a9de88ce952fef193c1bde109632bf2"
-    }
-  },
-  "capture_authorities": {
-    "still_capture": {
-      "file": "assets/media/pf07/provenance/capture-final-stills.mjs",
-      "sha256": "3086baaaa3fad78db754734959feaa319fc9414a9321e9aa27ab8754e750e8ef"
-    },
-    "retry_state_capture": {
-      "file": "assets/media/pf07/provenance/capture-v1.0.3-retry-state.mjs",
-      "sha256": "4ba4cbb61bc525862bbeaddd09912c4807658729cb96eaf1ee2390d7ec93bdde"
-    },
-    "ko_recording_capture": {
-      "file": "assets/media/pf07/provenance/record-public-media-ko-capture.mjs",
-      "sha256": "4932eae4bb4ff52070f89911b23d5285e893a7ae39996fce21a2d1ea05197f9d"
-    },
-    "current_recording_capture": {
-      "file": "assets/media/pf07/provenance/record-public-media.mjs",
-      "sha256": "389dbda276870c0cdc2f15a6d3951120f92bf466ad3cf07c101a1d4787fe96b5"
-    },
-    "release_evidence_builder": {
-      "file": "assets/media/pf07/provenance/build-v1.0.3-release-evidence.mjs",
-      "sha256": "e28aa22b3554f8e4925e9a9cdaded6af12b8ea1aa6eeff47d0789cf5ba684b56"
-    }
-  },
-  "retry_wait_observation": {
-    "state": "retry_wait",
-    "http_status": 503,
-    "attempt": 1,
-    "capture_authority": "assets/media/pf07/provenance/capture-v1.0.3-retry-state.mjs",
-    "capture_authority_sha256": "4ba4cbb61bc525862bbeaddd09912c4807658729cb96eaf1ee2390d7ec93bdde",
-    "assets": {
-      "ko": {
-        "file": "assets/media/pf07/current-ui/ko/operator-retrying-desktop.png",
-        "sha256": "30fe8696a445982530e87ab10ed4be6b50f6fb96bd852a654c6126de6edd249f"
+  "package_version": "1.0.4",
+  "package_artifact_id": "pf07-linux-x86_64",
+  "package_build_id": "pf07-build-7fefca73ae30774c9a09",
+  "package_artifact_manifest_sha256": "cd20448ac0fb53be2b745d815429bd5452f543614e2f0f74c9d3546325b82429",
+  "synthetic_checkout_identity": "pf07-demo@example.com",
+  "videos": {
+    "ko-purchase-delivery.mp4": {
+      "locale": "ko_KR",
+      "media_kind": "purchase-delivery",
+      "sha256": "b99b1418ba59355f21856a80b5e68432f769fc1fedc703cbbb0929869770f16a",
+      "codec": "h264",
+      "pixel_format": "yuv420p",
+      "width": 1280,
+      "height": 720,
+      "frame_count": 1860,
+      "duration_seconds": 62,
+      "poster": {
+        "file": "ko-purchase-delivery.png",
+        "sha256": "274aad8ee02d4de161f1cc09dbcfef302ac766d1ea178b8b2ce3bdcfb0e49bfc"
       },
-      "en": {
-        "file": "assets/media/pf07/current-ui/en/operator-retrying-desktop.png",
-        "sha256": "bc569deea6265990ff7a96f9bd7576d5fec6c0a24f35d59822ecc340aa119f2d"
-      }
+      "captions": {
+        "file": "ko-purchase-delivery.vtt",
+        "sha256": "f072c9b54bb8357d1b5743ac1976081ea0a27c0a25b8fade306fa01360189d15"
+      },
+      "timeline": {
+        "file": "ko-purchase-delivery.timeline.json",
+        "sha256": "ec8e9682199289774e65c47fe4dcac84ad6216e88b28d8ae3823b755366a2e29"
+      },
+      "continuous_capture": true,
+      "time_compression": false
+    },
+    "ko-failure-recovery.mp4": {
+      "locale": "ko_KR",
+      "media_kind": "failure-recovery",
+      "sha256": "d611ba69cc17bee9e437486f68f998812f1da8bf9882e16947c15a40fe4f549b",
+      "codec": "h264",
+      "pixel_format": "yuv420p",
+      "width": 1280,
+      "height": 720,
+      "frame_count": 737,
+      "duration_seconds": 24.567,
+      "poster": {
+        "file": "ko-failure-recovery.png",
+        "sha256": "dbdb2817d9de761e39baa64269c4893718b0c3d687c74778f423e40855ce28a9"
+      },
+      "captions": {
+        "file": "ko-failure-recovery.vtt",
+        "sha256": "d732c8ab5999d128cec9692fe21215d2be520e45cd506d15d8591e35559d1201"
+      },
+      "timeline": {
+        "file": "ko-failure-recovery.timeline.json",
+        "sha256": "612eaef547320a942460daad1ee3a8ba70d28bd002c4df8d8b8c02886a92d366"
+      },
+      "continuous_capture": true,
+      "time_compression": false
+    },
+    "en-purchase-delivery.mp4": {
+      "locale": "en_US",
+      "media_kind": "purchase-delivery",
+      "sha256": "d885514006e5db30446595535793e26f203114dfe036fd6dba6d66b3657b7ac3",
+      "codec": "h264",
+      "pixel_format": "yuv420p",
+      "width": 1280,
+      "height": 720,
+      "frame_count": 1860,
+      "duration_seconds": 62,
+      "poster": {
+        "file": "en-purchase-delivery.png",
+        "sha256": "031f65de8a2f568edf35c7e38e7cacd5a9de10b73bc901326e5550200d2c0d20"
+      },
+      "captions": {
+        "file": "en-purchase-delivery.vtt",
+        "sha256": "3176011084f8b1d3e0d34bc09341a511acb2ff4e9271032b4b55e660f1078a39"
+      },
+      "timeline": {
+        "file": "en-purchase-delivery.timeline.json",
+        "sha256": "cd84762bf9b139b540f6b6b6e9cb642784e8893692817d01c7b2872dd5e9b470"
+      },
+      "continuous_capture": true,
+      "time_compression": false
+    },
+    "en-failure-recovery.mp4": {
+      "locale": "en_US",
+      "media_kind": "failure-recovery",
+      "sha256": "0aee7ddd90c73238cffaa7ad74b5d58f6e0b64d024a47d1e07c3e260495dddec",
+      "codec": "h264",
+      "pixel_format": "yuv420p",
+      "width": 1280,
+      "height": 720,
+      "frame_count": 763,
+      "duration_seconds": 25.433,
+      "poster": {
+        "file": "en-failure-recovery.png",
+        "sha256": "0fed401cc6c0c293ffb48bd786cf47fe6520dad562ea720ba77d008184134d58"
+      },
+      "captions": {
+        "file": "en-failure-recovery.vtt",
+        "sha256": "7c94b90e7cffd5cafc755a24129d63998c83236095293cd598210a8af310d546"
+      },
+      "timeline": {
+        "file": "en-failure-recovery.timeline.json",
+        "sha256": "82484d095e289a6ee2548574867c6b87fb2aa45f187991a634aea5c63fa6646a"
+      },
+      "continuous_capture": true,
+      "time_compression": false
+    }
+  },
+  "release": {
+    "package_version": "1.0.4",
+    "release_tag": "pf07-v1.0.4",
+    "immutable_predecessor_tag": "pf07-v1.0.3",
+    "source_commit": "3ab195a72af7383698ced83e796d60dfbc3a9712",
+    "source_tree": "39079100db261f320263c3ce798eadb3c324ef64",
+    "package_build_id": "pf07-build-7fefca73ae30774c9a09",
+    "artifact_set_sha256": "1588245baf12bccdf701d61f04148dba6c02a84dbef21ee6fbee29b2a2b7aac4",
+    "linux_package_filename": "pf07-linux-x86_64-1.0.4.tar.gz",
+    "linux_package_sha256": "d1fdcf853e543f9b9ac8a873be030454bdff4358b2251343ef5860e67e39f114",
+    "linux_package_manifest_sha256": "cd20448ac0fb53be2b745d815429bd5452f543614e2f0f74c9d3546325b82429",
+    "release_url": "https://github.com/Cetacean916/oddroom-woo-orderops/releases/tag/pf07-v1.0.4",
+    "publication_state": "PUBLIC_PACKAGE_RELEASE_ACTIVE"
+  },
+  "guided_recording_script": "assets/media/pf07/provenance/record-guided-service-tour.mjs",
+  "guided_recording_script_sha256": "97efc2e1b59cc968ac2ce45be8bbf257eddcef68eca06c3ab8fec244994dfe7a",
+  "guided_videos": {
+    "ko-guided-overview.mp4": {
+      "locale": "ko_KR",
+      "media_kind": "guided-overview",
+      "file": "assets/media/pf07/videos/ko/guided-overview.mp4",
+      "sha256": "e07a6bb13319ab16dea68105e624c760dda68d729c23cbef327d7671926dba44",
+      "codec": "h264",
+      "pixel_format": "yuv420p",
+      "width": 1440,
+      "height": 900,
+      "duration_seconds": 85.8,
+      "bytes": 9524357,
+      "poster": {
+        "file": "assets/media/pf07/posters/ko/guided-overview.png",
+        "sha256": "9d9de7e058c3e6949eeeb404f9aab84994cf3200fa95a720eb3282ca3da97441"
+      },
+      "captions": {
+        "file": "assets/media/pf07/captions/ko/guided-overview.vtt",
+        "sha256": "5b59034f90abb129628847709d398adb39438287df90e255c47de4b9d718fee2"
+      },
+      "timeline": {
+        "file": "assets/media/pf07/timelines/ko/guided-overview.json",
+        "sha256": "8735726ff232ae72d9b2f8438b79bcd9cba47e9be9da06eb4acbc56ed7a172f4"
+      },
+      "continuous_capture": true,
+      "full_content_view": true,
+      "time_compression": false
+    },
+    "en-guided-overview.mp4": {
+      "locale": "en_US",
+      "media_kind": "guided-overview",
+      "file": "assets/media/pf07/videos/en/guided-overview.mp4",
+      "sha256": "f5191de87516cbce74d422a0f5e71085c70f420e605d59b10c829fec813556dd",
+      "codec": "h264",
+      "pixel_format": "yuv420p",
+      "width": 1440,
+      "height": 900,
+      "duration_seconds": 85.76,
+      "bytes": 10422754,
+      "poster": {
+        "file": "assets/media/pf07/posters/en/guided-overview.png",
+        "sha256": "31f080b70ecce0ffa85a8a6a003f7d84b13648d4388df749cc5e41ea54e3c854"
+      },
+      "captions": {
+        "file": "assets/media/pf07/captions/en/guided-overview.vtt",
+        "sha256": "e29dfd2e645eababe357c9a7e134a095ab4479f4b319b91aab82600d51fc432d"
+      },
+      "timeline": {
+        "file": "assets/media/pf07/timelines/en/guided-overview.json",
+        "sha256": "d11903cab454864729e264210eca6fc2e9a9b5b92614a9cd57559a219a480986"
+      },
+      "continuous_capture": true,
+      "full_content_view": true,
+      "time_compression": false
     }
   }
 }

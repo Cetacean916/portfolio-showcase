@@ -1,0 +1,55 @@
+{
+  "schema": "pf07.focused-public-media.v1",
+  "package_version": "1.0.4",
+  "artifact_id": "pf07-linux-x86_64",
+  "build_id": "pf07-build-7fefca73ae30774c9a09",
+  "artifact_manifest_sha256": "cd20448ac0fb53be2b745d815429bd5452f543614e2f0f74c9d3546325b82429",
+  "locale": "en_US",
+  "media_kind": "failure-recovery",
+  "total_seconds": 25.433,
+  "time_compression": false,
+  "chapters": [
+    {
+      "event": "OUTBOX_PENDING",
+      "at_seconds": 1.307,
+      "observation": "status_pending",
+      "label": "ORDER WAITING"
+    },
+    {
+      "event": "FAILURE_WORKER_RUN",
+      "at_seconds": 3.114,
+      "observation": "visible_interrupted_processing",
+      "label": "SIMULATED INTERRUPTION"
+    },
+    {
+      "event": "FAILED",
+      "at_seconds": 6.883,
+      "observation": "operator_attention_visible",
+      "label": "OPERATOR ATTENTION"
+    },
+    {
+      "event": "NORMAL_SCENARIO",
+      "at_seconds": 15.675,
+      "observation": "normal_processing_restored",
+      "label": "NORMAL PROCESSING RESTORED"
+    },
+    {
+      "event": "MANUAL_RETRY",
+      "at_seconds": 18.817,
+      "observation": "manual_retry_scheduled",
+      "label": "TRY AGAIN"
+    },
+    {
+      "event": "RECOVERY_WORKER_RUN",
+      "at_seconds": 20.623,
+      "observation": "visible_recovery_processing",
+      "label": "PROCESSING RESUMES"
+    },
+    {
+      "event": "RECOVERED",
+      "at_seconds": 24.484,
+      "observation": "status_recovered",
+      "label": "RECOVERY COMPLETE"
+    }
+  ]
+}

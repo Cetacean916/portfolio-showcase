@@ -1,16 +1,29 @@
 WEBVTT
 
-00:00.000 --> 00:08.200
-The operator reviews the order awaiting processing.
+1
+00:00:01.307 --> 00:00:03.114
+ORDER WAITING
 
-00:08.200 --> 00:12.500
-The same order reaches a failed state with a recovery action available.
+2
+00:00:03.114 --> 00:00:06.883
+SIMULATED INTERRUPTION
 
-00:12.500 --> 00:16.200
-The normal scenario is restored and retry processing is requested.
+3
+00:00:06.883 --> 00:00:15.675
+OPERATOR ATTENTION
 
-00:16.200 --> 00:23.100
-The same order is processed again and reaches recovered status.
+4
+00:00:15.675 --> 00:00:18.817
+NORMAL PROCESSING RESTORED
 
-00:23.100 --> 00:23.467
-Recovery is complete.
+5
+00:00:18.817 --> 00:00:20.623
+TRY AGAIN
+
+6
+00:00:20.623 --> 00:00:24.484
+PROCESSING RESUMES
+
+7
+00:00:24.484 --> 00:00:25.433
+RECOVERY COMPLETE

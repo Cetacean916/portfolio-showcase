@@ -1,19 +1,33 @@
 WEBVTT
 
-00:00.000 --> 00:05.800
-The package hub confirms that the service is ready.
+1
+00:00:00.000 --> 00:00:06.855
+Start the store and order operation in one place.
 
-00:05.800 --> 00:09.800
-The customer enters the store and browses the catalog.
+2
+00:00:06.855 --> 00:00:28.207
+This is the store customers meet first.
 
-00:09.800 --> 00:16.200
-A product is selected and added to the cart.
+3
+00:00:28.207 --> 00:00:35.569
+Compare the collection and choose a product.
 
-00:16.200 --> 00:23.600
-The synthetic checkout ends with a completed order.
+4
+00:00:35.569 --> 00:00:50.091
+Review the selected product in full.
 
-00:23.600 --> 00:32.000
-The operator picks up the completed order and reviews its status.
+5
+00:00:50.091 --> 00:00:56.791
+Confirm the selection before ordering.
 
-00:32.000 --> 00:39.680
-The order and its connected delivery finish successfully.
+6
+00:00:56.791 --> 00:01:05.703
+Complete the order without personal data.
+
+7
+00:01:05.703 --> 00:01:11.854
+The customer journey ends here.
+
+8
+00:01:11.854 --> 00:01:25.904
+The operator now receives the order.

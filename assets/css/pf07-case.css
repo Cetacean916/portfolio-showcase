@@ -311,7 +311,7 @@
   border-block: 1px solid var(--pf07-line-strong);
   background: var(--pf07-line);
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: 1fr;
   gap: 1px;
 }
 
@@ -324,9 +324,10 @@
 
 .pf07-lane-figure img {
   display: block;
-  aspect-ratio: 1.32 / 1;
-  object-fit: cover;
+  aspect-ratio: 16 / 10;
+  object-fit: contain;
   object-position: top;
+  background: var(--pf07-black);
 }
 
 .pf07-lane-figure figcaption {
@@ -480,7 +481,8 @@
 }
 
 .pf07-media-card.is-featured video {
-  max-height: min(72vh, 760px);
+  max-height: min(82vh, 900px);
+  object-fit: contain;
 }
 
 .pf07-chapters {
@@ -1073,6 +1075,52 @@
 
 .pf07-boundary p { margin: 0; color: #c8cac1; }
 
+.pf07-technical-details {
+  margin: 0 0 18px;
+  border: 1px solid var(--pf07-line-strong);
+  background: var(--pf07-surface);
+}
+
+.pf07-technical-details > summary {
+  min-height: 88px;
+  padding: 22px 26px;
+  display: grid;
+  grid-template-columns: minmax(220px, .7fr) minmax(0, 1.3fr) auto;
+  gap: 24px;
+  align-items: center;
+  cursor: pointer;
+  list-style: none;
+}
+
+.pf07-technical-details > summary::-webkit-details-marker {
+  display: none;
+}
+
+.pf07-technical-details > summary::after {
+  color: var(--pf07-orange);
+  content: "+";
+  font: 700 26px/1 ui-monospace, SFMono-Regular, Consolas, monospace;
+}
+
+.pf07-technical-details[open] > summary::after {
+  content: "−";
+}
+
+.pf07-technical-details > summary span {
+  font-size: 16px;
+  font-weight: 850;
+}
+
+.pf07-technical-details > summary small {
+  color: #62635c;
+  font-size: 13px;
+}
+
+.pf07-technical-details .evidence-link-grid {
+  border: 0;
+  border-top: 1px solid var(--pf07-line);
+}
+
 .pf07-case .case-bottom-nav { padding-top: 54px; }
 
 .pf07-case .case-bottom-nav .primary-button {
@@ -1234,7 +1282,7 @@
   .pf07-role-lane > header { min-height: 0; padding: 30px 24px; }
   .pf07-role-lane h3 { font-size: 34px; }
   .pf07-lane-visuals { grid-template-columns: 1fr; }
-  .pf07-lane-figure img { aspect-ratio: 1.45 / 1; }
+  .pf07-lane-figure img { aspect-ratio: auto; }
   .pf07-role-handoff {
     min-height: 132px;
     padding: 24px 16px;
@@ -1328,6 +1376,15 @@
     grid-template-columns: 1fr;
     gap: 9px;
     padding: 24px;
+  }
+
+  .pf07-technical-details > summary {
+    grid-template-columns: 1fr auto;
+    gap: 8px 16px;
+  }
+
+  .pf07-technical-details > summary small {
+    grid-column: 1 / -1;
   }
 
   .pf07-case .evidence-link-grid a:nth-child(odd) { border-right: 0; }
