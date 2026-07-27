@@ -108,7 +108,7 @@ const artifactManifestBytes = await fsp.readFile(artifactManifestPath);
 const artifactManifest = JSON.parse(artifactManifestBytes.toString("utf8"));
 if (artifactManifest.schema !== "pf07.artifact-manifest.v1"
   || artifactManifest.artifact_id !== "pf07-linux-x86_64"
-  || artifactManifest.package_version !== "1.0.5"
+  || artifactManifest.package_version !== "1.0.6"
   || typeof artifactManifest.build_id !== "string"
   || !artifactManifest.build_id.startsWith("pf07-build-")
   || artifactManifest.actual_os_runtime_execution !== false
@@ -891,8 +891,7 @@ async function recordLocale(locale, targets) {
   await details.scrollIntoViewIfNeeded();
   await caption(adminPage, words.result[0], words.result[1]);
   mark(purchaseCapture, purchaseTimeline, "INTEGRATION_RESULT", "order_result_visible");
-  const purchaseElapsed = (Date.now() - purchaseCapture.startedAt) / 1000;
-  if (purchaseElapsed < 62) await wait((62 - purchaseElapsed) * 1000);
+  await wait(2500);
   await stopCapture(purchaseCapture);
   activeCapture = null;
   await purchaseSession.context.close();

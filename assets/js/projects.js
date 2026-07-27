@@ -128,20 +128,21 @@ window.PORTFOLIO_PROJECTS = [
     refinement: {
       mediaBase: "assets/media/pf07/refinement",
       repositoryUrl: "https://github.com/Cetacean916/oddroom-woo-orderops",
+      sourceUrl: "https://github.com/Cetacean916/oddroom-woo-orderops/tree/pf07-v1.0.6",
       currentDelivery: {
-        buildId: "pf07-build-900537cb1491a0566633",
-        artifactSetSha256: "ffee8baab962b8e2542b176a993d2b65300ecb63f3bbdd7d98a549b4670e7dd5",
+        buildId: "pf07-build-ff2e0bdbc1e2e54502fc",
+        artifactSetSha256: "eed03e0be4de97b58980e5ee3198f47fbeea297266a230edf7a6eb85a87a9d23",
         publicationState: "PUBLIC_PACKAGE_RELEASE_ACTIVE",
-        releaseTag: "pf07-v1.0.5",
-        immutablePredecessorTag: "pf07-v1.0.4"
+        releaseTag: "pf07-v1.0.6",
+        immutablePredecessorTag: "pf07-v1.0.5"
       },
-      releaseUrl: "https://github.com/Cetacean916/oddroom-woo-orderops/releases/tag/pf07-v1.0.5",
+      releaseUrl: "https://github.com/Cetacean916/oddroom-woo-orderops/releases/tag/pf07-v1.0.6",
       releaseAssets: [
-        { filename: "pf07-windows-x64-1.0.5.zip", url: "https://github.com/Cetacean916/oddroom-woo-orderops/releases/download/pf07-v1.0.5/pf07-windows-x64-1.0.5.zip", sha256: "3354f9d5733883d89815a111178b9f68742f57b25c0684c206f8e00a87190bef" },
-        { filename: "pf07-windows-kvm-test-kit-1.0.5.zip", url: "https://github.com/Cetacean916/oddroom-woo-orderops/releases/download/pf07-v1.0.5/pf07-windows-kvm-test-kit-1.0.5.zip", sha256: "8aef350a8ae78a92ce35fb80187271a6f09a526316eb2757ff89a843563ee7e4" },
-        { filename: "pf07-macos-universal-1.0.5.zip", url: "https://github.com/Cetacean916/oddroom-woo-orderops/releases/download/pf07-v1.0.5/pf07-macos-universal-1.0.5.zip", sha256: "d0ccc3807ba4f12fe0625e78c7d967ae35b35df9b3b4c60ecb68255f13264ac2" },
-        { filename: "pf07-linux-x86_64-1.0.5.tar.gz", url: "https://github.com/Cetacean916/oddroom-woo-orderops/releases/download/pf07-v1.0.5/pf07-linux-x86_64-1.0.5.tar.gz", sha256: "e6c2634c43edc3d533fc9a1bec9e2704380c5bd3909a5f2b2b6a5b410b18982b" },
-        { filename: "pf07-linux-server-1.0.5.tar.gz", url: "https://github.com/Cetacean916/oddroom-woo-orderops/releases/download/pf07-v1.0.5/pf07-linux-server-1.0.5.tar.gz", sha256: "898cbb289728749641f8492f757087cbbee83850b008a859dff0af73def0a1d3" }
+        { filename: "pf07-windows-x64-1.0.6.zip", url: "https://github.com/Cetacean916/oddroom-woo-orderops/releases/download/pf07-v1.0.6/pf07-windows-x64-1.0.6.zip", sha256: "be4d4b9108f8bbc16c9b81de37ca2ac4c1e1bca62d291c1ace63812df4eab49d" },
+        { filename: "pf07-windows-kvm-test-kit-1.0.6.zip", url: "https://github.com/Cetacean916/oddroom-woo-orderops/releases/download/pf07-v1.0.6/pf07-windows-kvm-test-kit-1.0.6.zip", sha256: "63cb981ec795403e0f8240fb669243b627c02e1988da4dd805e50a049700935f" },
+        { filename: "pf07-macos-universal-1.0.6.zip", url: "https://github.com/Cetacean916/oddroom-woo-orderops/releases/download/pf07-v1.0.6/pf07-macos-universal-1.0.6.zip", sha256: "19e95dfd504e6f322dc5f84afc88ccb297aa4664d217a13b80a559eda452e3ae" },
+        { filename: "pf07-linux-x86_64-1.0.6.tar.gz", url: "https://github.com/Cetacean916/oddroom-woo-orderops/releases/download/pf07-v1.0.6/pf07-linux-x86_64-1.0.6.tar.gz", sha256: "0035d7f0a5203f2e34780acb52980e6a8fca1c7def688ae4cbd95b0572aefceb" },
+        { filename: "pf07-linux-server-1.0.6.tar.gz", url: "https://github.com/Cetacean916/oddroom-woo-orderops/releases/download/pf07-v1.0.6/pf07-linux-server-1.0.6.tar.gz", sha256: "07e109ce0e96ba7ced589277ea2050f04e9f2f5f325cb2c061337ba4d6fa8ec2" }
       ],
       evidenceUrls: [
         "https://github.com/Cetacean916/oddroom-woo-orderops",
@@ -149,7 +150,8 @@ window.PORTFOLIO_PROJECTS = [
         "https://github.com/Cetacean916/oddroom-woo-orderops/blob/main/plugin/oddroom-orderops/tests/run.php",
         "https://github.com/Cetacean916/oddroom-woo-orderops/blob/main/workflow/oddroom-orderops-vsl.json",
         "https://github.com/Cetacean916/oddroom-woo-orderops/blob/main/docs/RECOVERY-RUNBOOK.md",
-        "https://github.com/Cetacean916/oddroom-woo-orderops/releases/download/pf07-v1.0.5/ARTIFACT-MANIFEST.json",
+        "https://github.com/Cetacean916/oddroom-woo-orderops/releases/download/pf07-v1.0.6/ARTIFACT-MANIFEST.json",
+        "https://github.com/Cetacean916/oddroom-woo-orderops/releases/download/pf07-v1.0.6/PF07-RELEASE-MANIFEST.json",
         "assets/media/pf07/execution-proof.json"
       ],
       postCandidateAssets: [
@@ -169,9 +171,15 @@ window.PORTFOLIO_PROJECTS = [
           nav: { skip: "사례 내용으로 이동", work: "전체 작업", service: "자동화 서비스", standard: "검증 기준", back: "목록으로", home: "Junsoo Work Index 홈", menu: "주요 메뉴" },
           footer: ["Junsoo Work Index · 자체 제작 포트폴리오", "실제 도입은 수신자 계정·권한·데이터 범위에 맞춰 확정합니다."],
           orientation: {
-            eyebrow: "TWO EXPERIENCES, ONE HANDOFF",
+            eyebrow: "PROJECT AT A GLANCE",
             title: "각자의 자리에서,\n필요한 경험에 집중하도록.",
-            body: "고객은 상품을 살펴보고 주문을 마치는 데 집중합니다. 구매 과정에는 운영 정보가 끼어들지 않으며, 운영자는 주문이 완료된 뒤 필요한 정보만 이어받아 상태와 조치를 관리합니다."
+            body: "구매 과정은 운영 정보와 분리하고, 주문이 끝난 뒤에는 상태 확인과 복구에 필요한 정보만 운영으로 이어지도록 설계했습니다.",
+            summary: [
+              ["담당 범위", "서비스 구조 · UI/UX · 주문 자동화 · 배포"],
+              ["핵심 기술", "WooCommerce · PHP · n8n · Docker"],
+              ["구현 결과", "구매와 운영을 분리하고 상태·재시도·복구를 연결"],
+              ["확인 근거", "Linux 실제 실행 · 5종 배포 파일 · 공개 실행 영상"]
+            ]
           },
           overview: {
             eyebrow: "SERVICE OVERVIEW",
@@ -193,9 +201,9 @@ window.PORTFOLIO_PROJECTS = [
             detailTitle: "구매 과정과 주문 처리,\n각자의 관점에서.",
             detailSummary: "고객이 상품을 선택하고 주문을 마치는 과정과, 운영자가 접수된 주문을 확인하고 필요한 조치를 이어가는 과정을 따로 확인할 수 있습니다.",
             items: [
-              { id: "guided", label: "전체 서비스 소개", title: "고객이 구매하고,\n운영자가 주문을 이어받는 과정", summary: "상점 전체, 상품 탐색과 주문 완료, 운영 환경과 주문 확인을 충분한 크기와 속도로 차례로 보여드립니다.", duration: "약 1분 26초", src: "assets/media/pf07/videos/ko/guided-overview.mp4", poster: "assets/media/pf07/posters/ko/guided-overview.png", captions: "assets/media/pf07/captions/ko/guided-overview.vtt", chapters: [["00:00", "서비스 준비"], ["00:07", "상점 전체"], ["00:28", "제품 비교"], ["00:36", "제품 상세"], ["00:50", "장바구니"], ["00:57", "주문하기"], ["01:06", "주문 완료"], ["01:12", "운영자의 주문 확인"]] },
-              { id: "purchase", label: "구매와 주문 확인", title: "상품 선택부터,\n운영자의 주문 확인까지", summary: "고객의 구매 과정이 끝난 뒤 운영자가 같은 주문을 어떻게 이어받는지 보여드립니다.", duration: "약 62초", src: "assets/media/pf07/videos/ko/purchase-delivery.mp4", poster: "assets/media/pf07/posters/ko/purchase-delivery.png", captions: "assets/media/pf07/captions/ko/purchase-delivery.vtt", chapters: [["00:01", "서비스 준비"], ["00:08", "상점 둘러보기"], ["00:14", "제품 살펴보기"], ["00:18", "제품 선택"], ["00:23", "주문 전 확인"], ["00:27", "데모 주문"], ["00:31", "주문 접수"], ["00:35", "운영 목록"], ["00:38", "주문 처리"], ["00:42", "처리 완료"], ["00:46", "전달 결과"]] },
-              { id: "recovery", label: "실패와 복구", title: "실패한 주문을,\n다시 정상 흐름으로", summary: "운영자가 같은 주문의 실패 상태를 확인하고 다시 처리하여 복구 완료까지 이어가는 과정입니다.", duration: "약 25초", src: "assets/media/pf07/videos/ko/failure-recovery.mp4", poster: "assets/media/pf07/posters/ko/failure-recovery.png", captions: "assets/media/pf07/captions/ko/failure-recovery.vtt", chapters: [["00:01", "처리 대기"], ["00:03", "오류 상황"], ["00:07", "확인이 필요한 주문"], ["00:15", "정상 처리로 전환"], ["00:19", "다시 처리"], ["00:20", "처리 재개"], ["00:24", "복구 완료"]] }
+              { id: "guided", label: "전체 서비스 소개", title: "고객이 구매하고,\n운영자가 주문을 이어받는 과정", summary: "각 주요 페이지의 전체 구성을 먼저 살펴본 뒤, 상점 탐색과 주문 완료, 운영자의 주문 확인까지 실제 크기로 차례로 보여드립니다.", duration: "약 1분 50초", src: "assets/media/pf07/videos/ko/guided-overview.mp4", poster: "assets/media/pf07/posters/ko/guided-overview.png", captions: "assets/media/pf07/captions/ko/guided-overview.vtt", chapters: [["00:00", "서비스 준비"], ["00:11", "상점 전체"], ["00:37", "제품 비교"], ["00:49", "제품 상세"], ["01:08", "장바구니"], ["01:14", "주문하기"], ["01:23", "주문 완료"], ["01:34", "운영자의 주문 확인"]] },
+              { id: "purchase", label: "구매와 주문 확인", title: "상품 선택부터,\n운영자의 주문 확인까지", summary: "고객의 구매 과정이 끝난 뒤 운영자가 같은 주문을 어떻게 이어받는지 보여드립니다.", duration: "약 49초", src: "assets/media/pf07/videos/ko/purchase-delivery.mp4", poster: "assets/media/pf07/posters/ko/purchase-delivery.png", captions: "assets/media/pf07/captions/ko/purchase-delivery.vtt", chapters: [["00:01", "서비스 준비"], ["00:08", "상점 둘러보기"], ["00:14", "제품 살펴보기"], ["00:18", "제품 선택"], ["00:24", "주문 전 확인"], ["00:28", "데모 주문"], ["00:32", "주문 접수"], ["00:35", "운영 목록"], ["00:39", "주문 처리"], ["00:43", "처리 완료"], ["00:46", "전달 결과"]] },
+              { id: "recovery", label: "실패와 복구", title: "실패한 주문을,\n다시 정상 흐름으로", summary: "운영자가 같은 주문의 실패 상태를 확인하고 다시 처리하여 복구 완료까지 이어가는 과정입니다.", duration: "약 24초", src: "assets/media/pf07/videos/ko/failure-recovery.mp4", poster: "assets/media/pf07/posters/ko/failure-recovery.png", captions: "assets/media/pf07/captions/ko/failure-recovery.vtt", chapters: [["00:01", "처리 대기"], ["00:03", "오류 상황"], ["00:07", "확인이 필요한 주문"], ["00:14", "정상 처리로 전환"], ["00:18", "다시 처리"], ["00:19", "처리 재개"], ["00:23", "복구 완료"]] }
             ]
           },
           breadcrumb: "전체 작업 / 커머스 자동화", eyebrow: "COMMERCE + ORDER OPERATIONS", title: "구매 경험은 온전히,\n주문 운영은 이어지도록.",
@@ -203,6 +211,16 @@ window.PORTFOLIO_PROJECTS = [
           sourceAction: "공개 소스 보기", releaseAction: "최신 배포판 보기", mediaProofAction: "영상 기록 보기", overviewAction: "서비스 둘러보기", languageLabel: "언어", facts: [["2", "독립된 사용자 여정"], ["끝까지", "주문 상태 추적"], ["KO · EN", "현지화 경험"]],
           problemTitle: "주문 이후의 상태가 보이지 않으면,\n운영은 다시 수작업이 됩니다.", problem: "주문이 접수돼도 CRM 기록과 팀 알림이 각각 어디까지 처리됐는지 알 수 없으면 누락과 중복 확인이 반복됩니다.",
           solutionTitle: "주문마다 진행 상태와\n다음 조치를 남겼습니다.", solution: "주문을 한 번 기록하고, 완료한 단계는 다시 반복하지 않으며, 실패한 단계만 제한적으로 재시도하고 운영자가 복구할 수 있게 구성했습니다.",
+          operations: {
+            eyebrow: "ORDER CONTINUITY",
+            title: "주문이 끝난 뒤에도,\n필요한 일만 이어집니다.",
+            description: "주문은 한 번 남기고, 완료된 단계는 유지하며, 문제가 생긴 지점만 다시 처리합니다.",
+            items: [
+              ["주문을 안전하게 남깁니다.", "결제가 끝난 주문을 운영 기록으로 보관해 상태 확인의 기준으로 삼습니다.", "ORDER RETAINED"],
+              ["필요한 곳에만 전달합니다.", "고객·거래 기록과 팀 알림에 필요한 주문 정보만 순서대로 연결합니다.", "CRM · SALES · TEAM"],
+              ["멈춘 단계부터 복구합니다.", "완료한 작업은 반복하지 않고 실패 지점만 제한적으로 재시도하거나 운영자가 다시 처리합니다.", "RETRY · RECOVERY"]
+            ]
+          },
           pathTitle: "완료된 주문이,\n필요한 곳까지 이어지는 과정", pathIntro: "고객이 주문을 마치면 주문 정보를 안전하게 남기고, 고객 기록과 거래 정보, 팀 알림이 필요한 순서대로 이어집니다.",
           pathSteps: [["01", "주문 완료", "고객이 상품과 주문 정보를 확정합니다."], ["02", "주문 보관", "완료된 주문 정보를 잃지 않도록 남깁니다."], ["03", "순서대로 처리", "한 주문씩 필요한 전달을 이어갑니다."], ["04", "연결 확인", "올바른 주문 정보인지 확인합니다."], ["05", "기록과 알림", "고객 기록과 팀 알림에 반영합니다."]],
           surfacesTitle: "구매자와 운영자가 각자 필요한 화면", surfacesIntro: "한 상점 런타임을 한국어 중심·영어 전용 표현으로 전환하며, 상점 식별자와 주문 상태는 유지합니다.",
@@ -213,24 +231,37 @@ window.PORTFOLIO_PROJECTS = [
           packageTitle: "사용 환경에 맞는\n배포 파일을 제공합니다.", packageIntro: "Windows, macOS, Linux에서 시작할 수 있는 배포 파일과 첫 실행 안내를 함께 제공합니다. 각 환경에서 확인된 범위도 숨기지 않고 구분했습니다.",
           packages: [["Windows", "그래픽 실행 파일과 별도 KVM 확인 도구", "실행 파일 제공 · 실제 Windows 확인 별도"], ["macOS", "앱 실행 진입점과 최초 실행 안내", "앱 파일 제공 · 서명·공증 별도"], ["Linux local", "원클릭 런처와 로컬 관리 허브", "실제 허브 시작·주문·운영 확인"], ["Linux server", "서버용 실행 파일과 HTTPS 연결 안내", "배포 파일 제공 · 환경별 실행 확인 필요"]],
           downloadLabels: ["Windows x64 구매자 패키지", "Windows KVM 테스트 키트", "macOS universal 패키지", "Linux local x86_64", "Linux server x86_64"], downloadAction: "직접 다운로드", releaseAvailability: "Windows · macOS · Linux용 다운로드 제공",
-          finalProofTitle: "공개 1.0.5 배포와 실제 실행 기록", finalProofIntro: "같은 1.0.5 Linux 패키지에서 허브 시작부터 상점 구매, 주문 완료, 운영자 처리까지 직접 확인하고 다섯 플랫폼 배포 파일을 공개했습니다.", finalProofLabels: ["실제 Linux 허브 시작과 5개 서비스 연결", "한국어·영어 상점과 주문 운영 직접 확인", "Windows·macOS·Linux 배포 파일 5종", "commit a456592 · build pf07-build-900537cb1491a0566633"],
+          downloadGroupTitle: "플랫폼별 다운로드 보기", downloadGroupIntro: "파일명과 SHA-256을 확인한 뒤 필요한 환경의 패키지를 받을 수 있습니다.",
+          finalProofTitle: "공개 1.0.6 배포와 실제 실행 기록", finalProofIntro: "같은 1.0.6 Linux 패키지에서 허브 시작부터 상점 구매, 주문 완료, 운영자 처리까지 직접 확인하고 다섯 플랫폼 배포 파일을 공개했습니다.", finalProofLabels: ["실제 Linux 허브 시작과 5개 서비스 연결", "한국어·영어 상점과 주문 운영 직접 확인", "Windows·macOS·Linux 배포 파일 5종", "commit 36ff22a · build pf07-build-ff2e0bdbc1e2e54502fc"],
           videoTitle: "실제 실행과 복구 관측", videoIntro: "최종 패키지의 주문 처리와 실패·수동 재시도·복구를 연속 화면으로 확인합니다.", recoveryVideoTitle: "실패 → 재시도 → 복구", recoveryVideoSummary: "실패 worker, 수동 재시도, 복구 worker와 recovered 수렴을 같은 이벤트에서 보여줍니다.", normalVideoTitle: "주문 접수 → 외부 전달 → 완료", normalVideoSummary: "실제 WooCommerce 비금전 주문, outbox pending, 화면에 드러난 worker, completed 수렴을 연속 녹화했습니다.", videoFallback: "이 브라우저는 실행 영상을 지원하지 않습니다.",
-          videoLanguageBoundaryTitle: "한국어 런타임 실행 기록", videoLanguageBoundary: "이 페이지의 연속 영상은 한국어 1.0.5 런타임에서 기록했습니다. 영어 페이지에는 같은 경로를 영어 런타임에서 별도로 기록한 영상을 제공합니다.", videoLanguageAction: "영어 실행 기록 보기",
-          scorecardTitle: "이전 수락 실행에서 관측한 점수표", scorecardIntro: "1.0.5 직접 실행 기록과 구분해, 이전 수락 실행의 공개 10-gate 수치만 표시합니다.", scorecardHeaders: ["관측 항목", "실제 수치", "근거"], scorecard: [["지원 주문 이벤트", "4종", "GATE-02"], ["서로 다른 변수 입력 주문", "3건", "GATE-03"], ["동시 중복 억제", "worker 3 + retry conflict 1", "GATE-04"], ["자동 시도 상한", "6회 · 2/5/10/20/30초", "GATE-06"], ["부분 실패 복구", "CRM checkpoint 유지 · Slack 총 1", "GATE-07"], ["Reconciliation", "누락 4 + schedule-only 1 · 두 번째 0", "GATE-08"], ["Clean restore", "Deal 1 · payment Slack 1 · duplicate +0", "GATE-10"]],
-          evidenceTitle: "소스와 공개 근거", evidenceIntro: "최신 1.0.5 배포·실행 기록과 이전 수락 실행의 공개 근거를 구분해 확인할 수 있습니다.", evidenceLabels: ["공개 소스", "이전 수락 실행의 10-gate evidence", "WordPress tests", "n8n workflow", "복구 runbook", "1.0.5 배포 파일 인벤토리", "실행 영상 무결성 기록"], evidenceAction: "열기 ↗",
+          videoLanguageBoundaryTitle: "한국어 런타임 실행 기록", videoLanguageBoundary: "이 페이지의 연속 영상은 한국어 1.0.6 런타임에서 기록했습니다. 영어 페이지에는 같은 경로를 영어 런타임에서 별도로 기록한 영상을 제공합니다.", videoLanguageAction: "영어 실행 기록 보기",
+          scorecardTitle: "이전 수락 실행에서 관측한 점수표", scorecardIntro: "1.0.6 직접 실행 기록과 구분해, 이전 수락 실행의 공개 10-gate 수치만 표시합니다.", scorecardHeaders: ["관측 항목", "실제 수치", "근거"], scorecard: [["지원 주문 이벤트", "4종", "GATE-02"], ["서로 다른 변수 입력 주문", "3건", "GATE-03"], ["동시 중복 억제", "worker 3 + retry conflict 1", "GATE-04"], ["자동 시도 상한", "6회 · 2/5/10/20/30초", "GATE-06"], ["부분 실패 복구", "CRM checkpoint 유지 · Slack 총 1", "GATE-07"], ["Reconciliation", "누락 4 + schedule-only 1 · 두 번째 0", "GATE-08"], ["Clean restore", "Deal 1 · payment Slack 1 · duplicate +0", "GATE-10"]],
+          evidenceTitle: "소스와 공개 근거", evidenceIntro: "최신 1.0.6 배포·실행 기록과 이전 수락 실행의 공개 근거를 구분해 확인할 수 있습니다.", evidenceLabels: ["공개 소스", "이전 수락 실행의 10-gate evidence", "WordPress tests", "n8n workflow", "복구 runbook", "1.0.6 배포 파일 인벤토리", "1.0.6 릴리스 검증 manifest", "실행 영상 무결성 기록"], evidenceAction: "열기 ↗",
           detailsTitle: "구현과 공개 근거 자세히 보기", detailsIntro: "소스, 최신 배포판, 영상 기록이 필요한 경우에만 펼쳐보세요.",
           claimsTitle: "입증 범위와 비입증 범위", claimsIntro: "관측한 사실과 추가 도입 검증이 필요한 항목을 분리합니다.", provesTitle: "이 사례가 입증하는 것", notProvesTitle: "이 사례만으로 입증하지 않는 것", whatProves: ["내구 주문 추적을 가진 WooCommerce custom plugin", "중복 억제·제한 재시도·reconciliation 실행", "서명된 n8n adapter의 HubSpot·Slack 연결", "패키지 소유 clean restore 완료"], doesNotProve: ["Production load, scale, uptime, or SLA", "실결제·실고객·실매출 처리", "Formal exactly-once delivery", "Slack accepted/response-lost window의 절대적 제거", "모든 WooCommerce lifecycle edge"], hostingAvailability: "ON_DEMAND_ONLY · 합성 staging runtime은 검증 창에서만 실행하며 정적 case와 evidence는 계속 공개됩니다.",
           scopeTitle: "잘 맞는 의뢰와,\n별도 설계가 필요한 의뢰.", fitTitle: "이런 의뢰에 적합합니다", nonFitTitle: "별도 설계가 필요합니다", fit: ["주문을 CRM·메신저로 안정적으로 이관", "재시도·수동 판정·재조정이 필요한 운영", "가시적 진행 상태와 복구 근거가 필요한 맞춤형 WooCommerce"], nonFit: ["실결제·실고객 데이터로 즉시 운영해야 하는 요청", "고규모·고가용성·SLA 증명을 요구하는 시스템", "모든 WooCommerce lifecycle와 formal exactly-once를 바로 보증해야 하는 요청"],
-          boundaryTitle: "사례 범위", boundary: "합성 상품·주문과 비금전 결제 경로로 검증한 0 KRW 자체 제작 사례입니다. 실제 도입은 수신자 계정·권한·운영 정책에 맞춰 연결 시험과 사용자 인수를 다시 수행합니다."
+          boundaryTitle: "사례 범위", boundary: "합성 상품·주문과 비금전 결제 경로로 검증한 0 KRW 자체 제작 사례입니다. 실제 도입은 수신자 계정·권한·운영 정책에 맞춰 연결 시험과 사용자 인수를 다시 수행합니다.",
+          inquiry: {
+            eyebrow: "START A PROJECT",
+            title: "비슷한 주문 운영이 필요하다면,\n현재 흐름부터 함께 정리합니다.",
+            body: "사용 중인 상점과 주문 처리 방식, 반복되는 확인·복구 작업을 알려주시면 필요한 범위와 연결 방식을 나눠 제안합니다.",
+            action: "프로젝트 문의 양식 복사"
+          }
         },
         en: {
           htmlLang: "en", pageTitle: "OFFSET — buying and order operations", metaDescription: "A commerce system that keeps the customer buying journey focused while giving operators a clear path from order intake to recovery.",
           nav: { skip: "Skip to case study", work: "All work", service: "Automation services", standard: "Delivery standards", back: "Back to work", home: "Junsoo Work Index home", menu: "Main navigation" },
           footer: ["Junsoo Work Index · self-initiated portfolio", "A live rollout is scoped to the recipient accounts, permissions, and data boundary."],
           orientation: {
-            eyebrow: "TWO EXPERIENCES, ONE HANDOFF",
+            eyebrow: "PROJECT AT A GLANCE",
             title: "Each role stays focused\non the experience it needs.",
-            body: "Customers stay focused on discovering products and completing their order. Operational details never enter the buying journey; once the order is complete, operators receive only the information they need to manage its status and next action."
+            body: "The buying journey stays separate from operational detail. After checkout, only the information needed for order status and recovery moves into operations.",
+            summary: [
+              ["Scope", "Service structure · UI/UX · order automation · delivery"],
+              ["Core stack", "WooCommerce · PHP · n8n · Docker"],
+              ["Outcome", "Separated buying and operations with visible retry and recovery"],
+              ["Evidence", "Direct Linux operation · five packages · public recordings"]
+            ]
           },
           overview: {
             eyebrow: "SERVICE OVERVIEW",
@@ -252,8 +283,8 @@ window.PORTFOLIO_PROJECTS = [
             detailTitle: "Each role in action,\none journey at a time.",
             detailSummary: "Review the customer journey through product choice and checkout separately from the operator journey through order review and follow-up.",
             items: [
-              { id: "guided", label: "Complete service tour", title: "How customers buy,\nand operators receive orders", summary: "A deliberate full-size tour of the store, product discovery, checkout, the operating environment, and order review.", duration: "About 1 min 26 sec", src: "assets/media/pf07/videos/en/guided-overview.mp4", poster: "assets/media/pf07/posters/en/guided-overview.png", captions: "assets/media/pf07/captions/en/guided-overview.vtt", chapters: [["00:00", "Service ready"], ["00:07", "Complete storefront"], ["00:28", "Compare products"], ["00:36", "Product details"], ["00:50", "Cart"], ["00:57", "Checkout"], ["01:06", "Order complete"], ["01:12", "Operator order review"]] },
-              { id: "purchase", label: "Purchase and handoff", title: "From product choice\nto operator order review", summary: "A customer selects a product and completes the order before an operator reviews that same order.", duration: "About 62 seconds", src: "assets/media/pf07/videos/en/purchase-delivery.mp4", poster: "assets/media/pf07/posters/en/purchase-delivery.png", captions: "assets/media/pf07/captions/en/purchase-delivery.vtt", chapters: [["00:01", "Service ready"], ["00:08", "Explore the store"], ["00:14", "Browse products"], ["00:18", "Choose a product"], ["00:24", "Review the order"], ["00:27", "Safe demo order"], ["00:31", "Order received"], ["00:35", "Ready for operations"], ["00:38", "Process the order"], ["00:42", "Processing complete"], ["00:46", "Delivery result"]] },
+              { id: "guided", label: "Complete service tour", title: "How customers buy,\nand operators receive orders", summary: "See the complete layout of each key page first, then follow the storefront, checkout, and operator journey at a readable scale.", duration: "About 1 min 50 sec", src: "assets/media/pf07/videos/en/guided-overview.mp4", poster: "assets/media/pf07/posters/en/guided-overview.png", captions: "assets/media/pf07/captions/en/guided-overview.vtt", chapters: [["00:00", "Service ready"], ["00:11", "Complete storefront"], ["00:37", "Compare products"], ["00:49", "Product details"], ["01:07", "Cart"], ["01:14", "Checkout"], ["01:23", "Order complete"], ["01:34", "Operator order review"]] },
+              { id: "purchase", label: "Purchase and handoff", title: "From product choice\nto operator order review", summary: "A customer selects a product and completes the order before an operator reviews that same order.", duration: "About 49 seconds", src: "assets/media/pf07/videos/en/purchase-delivery.mp4", poster: "assets/media/pf07/posters/en/purchase-delivery.png", captions: "assets/media/pf07/captions/en/purchase-delivery.vtt", chapters: [["00:01", "Service ready"], ["00:09", "Explore the store"], ["00:15", "Browse products"], ["00:19", "Choose a product"], ["00:24", "Review the order"], ["00:28", "Safe demo order"], ["00:32", "Order received"], ["00:36", "Ready for operations"], ["00:39", "Process the order"], ["00:43", "Processing complete"], ["00:47", "Delivery result"]] },
               { id: "recovery", label: "Failure and recovery", title: "Recover a failed order\nwithout starting over", summary: "An operator reviews the failed state, retries the same order, and confirms its recovery.", duration: "About 25 seconds", src: "assets/media/pf07/videos/en/failure-recovery.mp4", poster: "assets/media/pf07/posters/en/failure-recovery.png", captions: "assets/media/pf07/captions/en/failure-recovery.vtt", chapters: [["00:01", "Awaiting processing"], ["00:03", "Processing error"], ["00:07", "Order needs attention"], ["00:15", "Restore normal processing"], ["00:18", "Retry processing"], ["00:20", "Processing resumes"], ["00:24", "Recovered"]] }
             ]
           },
@@ -262,6 +293,16 @@ window.PORTFOLIO_PROJECTS = [
           sourceAction: "View public source", releaseAction: "View latest release", mediaProofAction: "View media record", overviewAction: "Explore the service", languageLabel: "Language", facts: [["2", "independent user journeys"], ["End to end", "order-state visibility"], ["KO · EN", "localized experience"]],
           problemTitle: "When post-purchase status disappears,\noperations return to manual checks.", problem: "If a team cannot see whether CRM updates and notifications completed, every order creates another round of omission and duplicate checks.",
           solutionTitle: "Each order keeps its progress\nand its next action.", solution: "The system records the order once, preserves completed steps, retries only the failed stage within a clear limit, and gives operators a direct recovery path.",
+          operations: {
+            eyebrow: "ORDER CONTINUITY",
+            title: "After checkout,\nonly the work that remains continues.",
+            description: "The order is retained once, completed steps stay complete, and only the point of failure is resumed.",
+            items: [
+              ["Retain the completed order.", "The finished checkout becomes the operating record used to track status and next action.", "ORDER RETAINED"],
+              ["Send only what each destination needs.", "Required order details move in sequence to customer records, sales records, and team notifications.", "CRM · SALES · TEAM"],
+              ["Resume from the interrupted step.", "Completed work is not repeated; the failed stage is retried within a limit or resumed by an operator.", "RETRY · RECOVERY"]
+            ]
+          },
           pathTitle: "How a completed order\nreaches every place that needs it", pathIntro: "Once the customer finishes the order, the service keeps a reliable record and passes the necessary information to customer records, sales records, and team notifications in order.",
           pathSteps: [["01", "Order complete", "The customer confirms the product and order details."], ["02", "Order retained", "The completed order is kept safely."], ["03", "Handled in order", "Each order moves through the required delivery steps."], ["04", "Connection checked", "The service confirms that the order information is valid."], ["05", "Records and alerts", "Customer records and team notifications are updated."]],
           surfacesTitle: "A clear surface for buyers and operators", surfacesIntro: "The same store runtime switches between Korean-primary and English-only presentation while preserving store identity and order state.",
@@ -272,15 +313,22 @@ window.PORTFOLIO_PROJECTS = [
           packageTitle: "Choose the delivery package\nfor your environment.", packageIntro: "Windows, macOS, and Linux packages include a clear starting point and first-run guidance. The limits of what was exercised on each operating system remain explicit.",
           packages: [["Windows", "Graphical launcher plus a separate KVM review kit", "launcher provided · native Windows review separate"], ["macOS", "App entry point and first-launch guidance", "app provided · signing and notarization separate"], ["Linux local", "One-click launcher and local management hub", "hub start, ordering, and operations exercised"], ["Linux server", "Server entry point with HTTPS guidance", "package provided · environment-specific execution required"]],
           downloadLabels: ["Windows x64 buyer package", "Windows KVM test kit", "macOS universal package", "Linux local x86_64", "Linux server x86_64"], downloadAction: "Direct download", releaseAvailability: "Downloads for Windows, macOS, and Linux",
-          finalProofTitle: "Published 1.0.5 delivery and direct operation", finalProofIntro: "The same 1.0.5 Linux package was operated directly from hub startup through storefront purchase, order completion, and operator handling before five platform packages were published.", finalProofLabels: ["Direct Linux hub start with five connected services", "Korean and English storefront and order operations observed", "Five Windows, macOS, and Linux delivery packages", "Commit a456592 · build pf07-build-900537cb1491a0566633"],
+          downloadGroupTitle: "View downloads by platform", downloadGroupIntro: "Check the filename and SHA-256 before choosing the package for your environment.",
+          finalProofTitle: "Published 1.0.6 delivery and direct operation", finalProofIntro: "The same 1.0.6 Linux package was operated directly from hub startup through storefront purchase, order completion, and operator handling before five platform packages were published.", finalProofLabels: ["Direct Linux hub start with five connected services", "Korean and English storefront and order operations observed", "Five Windows, macOS, and Linux delivery packages", "Commit 36ff22a · build pf07-build-ff2e0bdbc1e2e54502fc"],
           videoTitle: "Observed execution and recovery", videoIntro: "Continuous recordings show final-package order handling and the failure, manual-retry, and recovery path.", recoveryVideoTitle: "Failure → retry → recovery", recoveryVideoSummary: "The same event shows the failure worker, manual retry, recovery worker, and convergence to recovered.", normalVideoTitle: "Order → delivery → completion", normalVideoSummary: "A real non-monetary WooCommerce order proceeds through outbox pending, a visible worker, and completed delivery.", videoFallback: "This browser does not support the execution video.",
-          videoLanguageBoundaryTitle: "English runtime execution record", videoLanguageBoundary: "The continuous recordings on this page were captured from the English 1.0.5 runtime. The Korean page provides the same paths in separately recorded Korean footage.", videoLanguageAction: "View the Korean execution record",
-          scorecardTitle: "Scorecard from the preceding acceptance run", scorecardIntro: "These ten public-gate values remain separate from the direct 1.0.5 execution record.", scorecardHeaders: ["Observation", "Observed value", "Evidence"], scorecard: [["Supported order events", "4 types", "GATE-02"], ["Distinct variable-input orders", "3", "GATE-03"], ["Concurrent duplicate suppression", "worker 3 + retry conflict 1", "GATE-04"], ["Automatic-attempt cap", "6 · 2/5/10/20/30 seconds", "GATE-06"], ["Partial-failure recovery", "CRM checkpoint kept · Slack total 1", "GATE-07"], ["Reconciliation", "missing 4 + schedule-only 1 · second scan 0", "GATE-08"], ["Clean restore", "Deal 1 · payment Slack 1 · duplicate +0", "GATE-10"]],
-          evidenceTitle: "Source and public evidence", evidenceIntro: "Review the current 1.0.5 release and execution record separately from the preceding acceptance evidence.", evidenceLabels: ["Public source", "Preceding acceptance 10-gate evidence", "WordPress tests", "n8n workflow", "Recovery runbook", "1.0.5 artifact inventory", "Execution-video integrity record"], evidenceAction: "Open ↗",
+          videoLanguageBoundaryTitle: "English runtime execution record", videoLanguageBoundary: "The continuous recordings on this page were captured from the English 1.0.6 runtime. The Korean page provides the same paths in separately recorded Korean footage.", videoLanguageAction: "View the Korean execution record",
+          scorecardTitle: "Scorecard from the preceding acceptance run", scorecardIntro: "These ten public-gate values remain separate from the direct 1.0.6 execution record.", scorecardHeaders: ["Observation", "Observed value", "Evidence"], scorecard: [["Supported order events", "4 types", "GATE-02"], ["Distinct variable-input orders", "3", "GATE-03"], ["Concurrent duplicate suppression", "worker 3 + retry conflict 1", "GATE-04"], ["Automatic-attempt cap", "6 · 2/5/10/20/30 seconds", "GATE-06"], ["Partial-failure recovery", "CRM checkpoint kept · Slack total 1", "GATE-07"], ["Reconciliation", "missing 4 + schedule-only 1 · second scan 0", "GATE-08"], ["Clean restore", "Deal 1 · payment Slack 1 · duplicate +0", "GATE-10"]],
+          evidenceTitle: "Source and public evidence", evidenceIntro: "Review the current 1.0.6 release and execution record separately from the preceding acceptance evidence.", evidenceLabels: ["Public source", "Preceding acceptance 10-gate evidence", "WordPress tests", "n8n workflow", "Recovery runbook", "1.0.6 artifact inventory", "1.0.6 release evidence manifest", "Execution-video integrity record"], evidenceAction: "Open ↗",
           detailsTitle: "View implementation and public records", detailsIntro: "Expand only if you need the source, latest release, or media record.",
           claimsTitle: "What this proves and does not prove", claimsIntro: "Observed facts stay separate from claims that require deployment-specific validation.", provesTitle: "What this case proves", notProvesTitle: "What this case does not prove", whatProves: ["A WooCommerce custom plugin with durable order tracking", "Executed duplicate suppression, bounded retry, and reconciliation", "A signed n8n adapter connected to HubSpot and Slack", "A completed package-owned clean restore"], doesNotProve: ["Production load, scale, uptime, or SLA", "Live payments, customers, or revenue", "Formal exactly-once delivery", "Absolute removal of the Slack accepted/response-lost window", "Every WooCommerce lifecycle edge"], hostingAvailability: "ON_DEMAND_ONLY · The synthetic staging runtime operates only during validation windows; the static case and evidence remain public.",
           scopeTitle: "Where this package fits", fitTitle: "Good fit", nonFitTitle: "Needs separate design", fit: ["Reliable WooCommerce handoff into CRM and team messaging", "Operations that need bounded retry, operator decision, and reconciliation", "Custom commerce work that needs visible state and recovery evidence"], nonFit: ["Immediate production use with live payments or customer data", "Systems that already require large-scale availability or SLA proof", "Requests that demand every WooCommerce lifecycle edge and formal exactly-once guarantees"],
-          boundaryTitle: "Case boundary", boundary: "This is a 0 KRW self-initiated case validated with synthetic products, orders, and a non-monetary checkout path. A live rollout repeats connection testing and acceptance against the recipient accounts, permissions, and operating policy."
+          boundaryTitle: "Case boundary", boundary: "This is a 0 KRW self-initiated case validated with synthetic products, orders, and a non-monetary checkout path. A live rollout repeats connection testing and acceptance against the recipient accounts, permissions, and operating policy.",
+          inquiry: {
+            eyebrow: "START A PROJECT",
+            title: "Need a similar order workflow?\nStart with the process you have.",
+            body: "Share your current storefront, order handling, and recurring recovery work. I will separate the essential delivery path from the integrations that need their own scope.",
+            action: "Copy project inquiry brief"
+          }
         }
       }
     }

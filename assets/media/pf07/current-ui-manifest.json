@@ -5,31 +5,31 @@
   "classification": "PUBLIC_SANITIZED_RUNTIME_CAPTURE",
   "metadata_stripped": true,
   "release": {
-    "package_version": "1.0.5",
-    "release_tag": "pf07-v1.0.5",
-    "immutable_predecessor_tag": "pf07-v1.0.4",
-    "source_commit": "a456592adf9cdeca75b7332cc916265034267c8b",
-    "source_tree": "980c7363c3c21dccad73291882043029ce2c93be",
-    "package_build_id": "pf07-build-900537cb1491a0566633",
-    "artifact_set_sha256": "ffee8baab962b8e2542b176a993d2b65300ecb63f3bbdd7d98a549b4670e7dd5",
-    "linux_package_filename": "pf07-linux-x86_64-1.0.5.tar.gz",
-    "linux_package_sha256": "e6c2634c43edc3d533fc9a1bec9e2704380c5bd3909a5f2b2b6a5b410b18982b",
-    "linux_package_manifest_sha256": "c6c40d52df8d40d45b5894f65f953e2758d6c3b523b17e6c9bf5295bd413128d",
-    "release_url": "https://github.com/Cetacean916/oddroom-woo-orderops/releases/tag/pf07-v1.0.5",
+    "package_version": "1.0.6",
+    "release_tag": "pf07-v1.0.6",
+    "immutable_predecessor_tag": "pf07-v1.0.5",
+    "source_commit": "36ff22a69cd04898c44d801c86dd35df175b79ff",
+    "source_tree": "0ea3338bf0dbc6756b2afba869cb1106a9d24aaa",
+    "package_build_id": "pf07-build-ff2e0bdbc1e2e54502fc",
+    "artifact_set_sha256": "eed03e0be4de97b58980e5ee3198f47fbeea297266a230edf7a6eb85a87a9d23",
+    "linux_package_filename": "pf07-linux-x86_64-1.0.6.tar.gz",
+    "linux_package_sha256": "0035d7f0a5203f2e34780acb52980e6a8fca1c7def688ae4cbd95b0572aefceb",
+    "linux_package_manifest_sha256": "925b96056870997f31f8807e4a429b6e88847ba5572f793e304340ba588f757a",
+    "release_url": "https://github.com/Cetacean916/oddroom-woo-orderops/releases/tag/pf07-v1.0.6",
     "publication_state": "PUBLIC_PACKAGE_RELEASE_ACTIVE"
   },
   "capture_authorities": {
     "still_capture": {
-      "file": "assets/media/pf07/provenance/capture-current-ui-1.0.5.mjs",
-      "sha256": "84210347d209078c727801bbff0822850f7a6d1a96309c42d788c8835160ed79"
+      "file": "assets/media/pf07/provenance/capture-current-ui-1.0.6.mjs",
+      "sha256": "3398421ddc98b971e788c239bfdce9cc92074f545f1718f31f924f16dfcff8b8"
     },
     "localized_recording": {
       "file": "assets/media/pf07/provenance/record-public-media.mjs",
-      "sha256": "70088d518619dc4de3d39823e081111c639b94659f7a8700ff5af844eb4b8d09"
+      "sha256": "ed584630909828060ace488ae6790d94752151e6ea0d4e719ba00044027c49de"
     },
     "guided_recording": {
       "file": "assets/media/pf07/provenance/record-guided-service-tour.mjs",
-      "sha256": "9c4a3f9393c5c700eab0c5271343ef094c91ec5761a7ce901e0f80845bb5119e"
+      "sha256": "aa2beef1545bcfda595ff540e1841aa5306d5b73df2b09707ea9fc24fb58521b"
     }
   },
   "exact_file_count": 24,
@@ -47,7 +47,7 @@
       "source_route": "/cart/",
       "source_kind": "direct-runtime-capture",
       "transformation": "promoted-without-pixel-mutation",
-      "observed_on": "2026-07-26",
+      "observed_on": "2026-07-27",
       "metadata_stripped": true,
       "width": 1440,
       "height": 1000,
@@ -63,7 +63,7 @@
       "source_route": "/checkout/",
       "source_kind": "direct-runtime-capture",
       "transformation": "promoted-without-pixel-mutation",
-      "observed_on": "2026-07-26",
+      "observed_on": "2026-07-27",
       "metadata_stripped": true,
       "width": 1440,
       "height": 1000,
@@ -79,7 +79,7 @@
       "source_route": "/wp-admin/admin.php?page=oddroom-orderops",
       "source_kind": "direct-runtime-capture",
       "transformation": "promoted-without-pixel-mutation",
-      "observed_on": "2026-07-26",
+      "observed_on": "2026-07-27",
       "metadata_stripped": true,
       "width": 1440,
       "height": 1000,
@@ -95,12 +95,12 @@
       "source_route": "/wp-admin/admin.php?page=oddroom-orderops",
       "source_kind": "direct-runtime-capture",
       "transformation": "promoted-without-pixel-mutation",
-      "observed_on": "2026-07-26",
+      "observed_on": "2026-07-27",
       "metadata_stripped": true,
       "width": 1440,
       "height": 1000,
-      "bytes": 73871,
-      "sha256": "dccb3210fe3ee8857b220c716bab2d4772b389b99a9a335b631ed95f15e6773a"
+      "bytes": 73983,
+      "sha256": "81dc3eeb2df5a35c9471f32dcb6e2ed4c74137ab75e5e525be3557a6e7eaf26e"
     },
     {
       "asset_id": "PF07-CURRENT-KO-OPERATOR_RECOVERED_DESKTOP",
@@ -111,12 +111,12 @@
       "source_route": "/wp-admin/admin.php?page=oddroom-orderops",
       "source_kind": "direct-runtime-capture",
       "transformation": "promoted-without-pixel-mutation",
-      "observed_on": "2026-07-26",
+      "observed_on": "2026-07-27",
       "metadata_stripped": true,
       "width": 1440,
       "height": 1000,
-      "bytes": 74204,
-      "sha256": "89564105ea4be289ab9d70b1cf667c78e934c92077026caab699b805b695deb6"
+      "bytes": 74318,
+      "sha256": "53c018eb6c4ff14b0350d7d789b26b84c7ea96385b5701ef1d79e0af2f112f3f"
     },
     {
       "asset_id": "PF07-CURRENT-KO-OPERATOR_RETRYING_DESKTOP",
@@ -127,12 +127,12 @@
       "source_route": "/wp-admin/admin.php?page=oddroom-orderops",
       "source_kind": "direct-runtime-capture",
       "transformation": "promoted-without-pixel-mutation",
-      "observed_on": "2026-07-26",
+      "observed_on": "2026-07-27",
       "metadata_stripped": true,
       "width": 1440,
       "height": 1000,
-      "bytes": 73843,
-      "sha256": "b4b39255b4873767c3793197d3c7d178477ead35d2ecbebcb519e12e39950107"
+      "bytes": 73957,
+      "sha256": "9748cbb10a5d78664ad6113c24d213556874a2846588110048a85d93be0eefc7"
     },
     {
       "asset_id": "PF07-CURRENT-KO-ORDER_COMPLETE_DESKTOP",
@@ -143,12 +143,12 @@
       "source_route": "/checkout/order-received/:synthetic-order",
       "source_kind": "direct-runtime-capture",
       "transformation": "promoted-without-pixel-mutation",
-      "observed_on": "2026-07-26",
+      "observed_on": "2026-07-27",
       "metadata_stripped": true,
       "width": 1440,
       "height": 1543,
-      "bytes": 112907,
-      "sha256": "cfcf54c8bfb2bfda52b85b4121c921f02d3cec0b6cd8ef400498c7a80c62d0a3"
+      "bytes": 112739,
+      "sha256": "171a51d22d12fc032e0c78ff53e8148358e3acefe1bbe55891c96e37522f5150"
     },
     {
       "asset_id": "PF07-CURRENT-KO-PRODUCT_DETAIL_DESKTOP",
@@ -159,7 +159,7 @@
       "source_route": "/product/offset-dock/",
       "source_kind": "direct-runtime-capture",
       "transformation": "promoted-without-pixel-mutation",
-      "observed_on": "2026-07-26",
+      "observed_on": "2026-07-27",
       "metadata_stripped": true,
       "width": 1440,
       "height": 1000,
@@ -175,12 +175,12 @@
       "source_route": "package-hub:/",
       "source_kind": "direct-runtime-capture",
       "transformation": "promoted-without-pixel-mutation",
-      "observed_on": "2026-07-26",
+      "observed_on": "2026-07-27",
       "metadata_stripped": true,
       "width": 1440,
       "height": 1567,
-      "bytes": 200671,
-      "sha256": "16eeed93d3dd90e692e9e6e74012bb825dd6b0417712849e597be033ec7d045c"
+      "bytes": 200713,
+      "sha256": "6065e4a51c387ccd5ae99c37c6021ec7ce2a89094969b69b56ff69c606724ff9"
     },
     {
       "asset_id": "PF07-CURRENT-KO-STOREFRONT_HOME_DESKTOP",
@@ -191,7 +191,7 @@
       "source_route": "/",
       "source_kind": "direct-runtime-capture",
       "transformation": "promoted-without-pixel-mutation",
-      "observed_on": "2026-07-26",
+      "observed_on": "2026-07-27",
       "metadata_stripped": true,
       "width": 1440,
       "height": 1000,
@@ -207,7 +207,7 @@
       "source_route": "/",
       "source_kind": "direct-runtime-capture",
       "transformation": "promoted-without-pixel-mutation",
-      "observed_on": "2026-07-26",
+      "observed_on": "2026-07-27",
       "metadata_stripped": true,
       "width": 390,
       "height": 844,
@@ -223,7 +223,7 @@
       "source_route": "/shop/",
       "source_kind": "direct-runtime-capture",
       "transformation": "promoted-without-pixel-mutation",
-      "observed_on": "2026-07-26",
+      "observed_on": "2026-07-27",
       "metadata_stripped": true,
       "width": 1440,
       "height": 1000,
@@ -239,7 +239,7 @@
       "source_route": "/cart/",
       "source_kind": "direct-runtime-capture",
       "transformation": "promoted-without-pixel-mutation",
-      "observed_on": "2026-07-26",
+      "observed_on": "2026-07-27",
       "metadata_stripped": true,
       "width": 1440,
       "height": 1000,
@@ -255,7 +255,7 @@
       "source_route": "/checkout/",
       "source_kind": "direct-runtime-capture",
       "transformation": "promoted-without-pixel-mutation",
-      "observed_on": "2026-07-26",
+      "observed_on": "2026-07-27",
       "metadata_stripped": true,
       "width": 1440,
       "height": 1000,
@@ -271,7 +271,7 @@
       "source_route": "/wp-admin/admin.php?page=oddroom-orderops",
       "source_kind": "direct-runtime-capture",
       "transformation": "promoted-without-pixel-mutation",
-      "observed_on": "2026-07-26",
+      "observed_on": "2026-07-27",
       "metadata_stripped": true,
       "width": 1440,
       "height": 1000,
@@ -287,12 +287,12 @@
       "source_route": "/wp-admin/admin.php?page=oddroom-orderops",
       "source_kind": "direct-runtime-capture",
       "transformation": "promoted-without-pixel-mutation",
-      "observed_on": "2026-07-26",
+      "observed_on": "2026-07-27",
       "metadata_stripped": true,
       "width": 1440,
       "height": 1000,
-      "bytes": 75585,
-      "sha256": "9f9b304db72435c2f3f1276969edf2fa2f1b3141b6a69593eb2f9bcbdaa263ee"
+      "bytes": 75499,
+      "sha256": "dea37360e140ee7ea37f1bc272dfe4cac99570a74eb91412cf4e085f1785384b"
     },
     {
       "asset_id": "PF07-CURRENT-EN-OPERATOR_RECOVERED_DESKTOP",
@@ -303,12 +303,12 @@
       "source_route": "/wp-admin/admin.php?page=oddroom-orderops",
       "source_kind": "direct-runtime-capture",
       "transformation": "promoted-without-pixel-mutation",
-      "observed_on": "2026-07-26",
+      "observed_on": "2026-07-27",
       "metadata_stripped": true,
       "width": 1440,
       "height": 1000,
-      "bytes": 76688,
-      "sha256": "2cb89347a90765b13b2797d29451ca57c945e009197eed53fcedcdd8ba876198"
+      "bytes": 76609,
+      "sha256": "4076efae1586171bc029c370516e9a7e5d0a1a2a4a17a3cf3d728a743d1cb97e"
     },
     {
       "asset_id": "PF07-CURRENT-EN-OPERATOR_RETRYING_DESKTOP",
@@ -319,12 +319,12 @@
       "source_route": "/wp-admin/admin.php?page=oddroom-orderops",
       "source_kind": "direct-runtime-capture",
       "transformation": "promoted-without-pixel-mutation",
-      "observed_on": "2026-07-26",
+      "observed_on": "2026-07-27",
       "metadata_stripped": true,
       "width": 1440,
       "height": 1000,
-      "bytes": 75814,
-      "sha256": "1bb090c959ab21fe567443cdc12fe46a3910233518a2c89581c1d571753383cf"
+      "bytes": 75740,
+      "sha256": "4881e012add39d3c7c0f7f33c2ec834a313bf5f72339c756eb543eb8e7eebf89"
     },
     {
       "asset_id": "PF07-CURRENT-EN-ORDER_COMPLETE_DESKTOP",
@@ -335,12 +335,12 @@
       "source_route": "/checkout/order-received/:synthetic-order",
       "source_kind": "direct-runtime-capture",
       "transformation": "promoted-without-pixel-mutation",
-      "observed_on": "2026-07-26",
+      "observed_on": "2026-07-27",
       "metadata_stripped": true,
       "width": 1440,
       "height": 1543,
-      "bytes": 112929,
-      "sha256": "c29b5a1bcc32e8a1f45eebcadc6b0245b39e66d90ffeea7acc960d043215d7fb"
+      "bytes": 112940,
+      "sha256": "973dda8a237c043d91861c087322ab468a3db470db802ae67f99a89c4c1ba6b8"
     },
     {
       "asset_id": "PF07-CURRENT-EN-PRODUCT_DETAIL_DESKTOP",
@@ -351,7 +351,7 @@
       "source_route": "/product/offset-dock/",
       "source_kind": "direct-runtime-capture",
       "transformation": "promoted-without-pixel-mutation",
-      "observed_on": "2026-07-26",
+      "observed_on": "2026-07-27",
       "metadata_stripped": true,
       "width": 1440,
       "height": 1000,
@@ -367,12 +367,12 @@
       "source_route": "package-hub:/",
       "source_kind": "direct-runtime-capture",
       "transformation": "promoted-without-pixel-mutation",
-      "observed_on": "2026-07-26",
+      "observed_on": "2026-07-27",
       "metadata_stripped": true,
       "width": 1440,
       "height": 1737,
-      "bytes": 227704,
-      "sha256": "47eac748bd3650157d41fcf95ae61dd54eee7a4eec89345e4451f9009b6e212a"
+      "bytes": 227747,
+      "sha256": "9569cac53ba9750111d7afe4c6f088989d985daca3a06bc5bf4cfb011b923892"
     },
     {
       "asset_id": "PF07-CURRENT-EN-STOREFRONT_HOME_DESKTOP",
@@ -383,7 +383,7 @@
       "source_route": "/",
       "source_kind": "direct-runtime-capture",
       "transformation": "promoted-without-pixel-mutation",
-      "observed_on": "2026-07-26",
+      "observed_on": "2026-07-27",
       "metadata_stripped": true,
       "width": 1440,
       "height": 1000,
@@ -399,7 +399,7 @@
       "source_route": "/",
       "source_kind": "direct-runtime-capture",
       "transformation": "promoted-without-pixel-mutation",
-      "observed_on": "2026-07-26",
+      "observed_on": "2026-07-27",
       "metadata_stripped": true,
       "width": 390,
       "height": 844,
@@ -415,7 +415,7 @@
       "source_route": "/shop/",
       "source_kind": "direct-runtime-capture",
       "transformation": "promoted-without-pixel-mutation",
-      "observed_on": "2026-07-26",
+      "observed_on": "2026-07-27",
       "metadata_stripped": true,
       "width": 1440,
       "height": 1000,

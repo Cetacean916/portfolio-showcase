@@ -1,77 +1,77 @@
 {
   "schema": "pf07.focused-public-media.v1",
-  "package_version": "1.0.5",
+  "package_version": "1.0.6",
   "artifact_id": "pf07-linux-x86_64",
-  "build_id": "pf07-build-900537cb1491a0566633",
-  "artifact_manifest_sha256": "c6c40d52df8d40d45b5894f65f953e2758d6c3b523b17e6c9bf5295bd413128d",
+  "build_id": "pf07-build-ff2e0bdbc1e2e54502fc",
+  "artifact_manifest_sha256": "925b96056870997f31f8807e4a429b6e88847ba5572f793e304340ba588f757a",
   "locale": "en_US",
   "media_kind": "purchase-delivery",
-  "total_seconds": 61.967,
+  "total_seconds": 49.133,
   "time_compression": false,
   "chapters": [
     {
       "event": "LAUNCH_HUB",
-      "at_seconds": 1.307,
+      "at_seconds": 1.309,
       "observation": "package_hub_ready",
       "label": "SERVICE READY"
     },
     {
       "event": "LIVE_STOREFRONT",
-      "at_seconds": 8.28,
+      "at_seconds": 8.732,
       "observation": "home_visible",
       "label": "EXPLORE THE STORE"
     },
     {
       "event": "SHOP_OPENED",
-      "at_seconds": 14.169,
+      "at_seconds": 14.718,
       "observation": "shop_visible",
       "label": "BROWSE PRODUCTS"
     },
     {
       "event": "PRODUCT_SELECTED",
-      "at_seconds": 18.126,
+      "at_seconds": 18.736,
       "observation": "product_page_visible",
       "label": "PRODUCT SELECTED"
     },
     {
       "event": "CART_READY",
-      "at_seconds": 23.521,
+      "at_seconds": 24.172,
       "observation": "cart_contains_product",
       "label": "REVIEW THE ORDER"
     },
     {
       "event": "CHECKOUT_INPUT",
-      "at_seconds": 27.443,
+      "at_seconds": 28.124,
       "observation": "synthetic_checkout_input_visible",
       "label": "SAFE DEMO ORDER"
     },
     {
       "event": "ORDER_RECEIVED",
-      "at_seconds": 31.365,
+      "at_seconds": 32.153,
       "observation": "woocommerce_confirmation_visible",
       "label": "ORDER RECEIVED"
     },
     {
       "event": "OUTBOX_PENDING",
-      "at_seconds": 35.151,
+      "at_seconds": 35.993,
       "observation": "status_pending",
       "label": "READY FOR OPERATIONS"
     },
     {
       "event": "WORKER_RUN",
-      "at_seconds": 38.457,
+      "at_seconds": 39.302,
       "observation": "visible_terminal_foreground_worker_exit_zero",
       "label": "PROCESSING THE ORDER"
     },
     {
       "event": "ADMIN_COMPLETED",
-      "at_seconds": 42.367,
+      "at_seconds": 43.426,
       "observation": "status_completed",
       "label": "PROCESSING COMPLETE"
     },
     {
       "event": "INTEGRATION_RESULT",
-      "at_seconds": 45.514,
+      "at_seconds": 46.573,
       "observation": "order_result_visible",
       "label": "THE RIGHT DETAILS, DELIVERED"
     }

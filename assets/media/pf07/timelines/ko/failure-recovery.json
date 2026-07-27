@@ -1,53 +1,53 @@
 {
   "schema": "pf07.focused-public-media.v1",
-  "package_version": "1.0.5",
+  "package_version": "1.0.6",
   "artifact_id": "pf07-linux-x86_64",
-  "build_id": "pf07-build-900537cb1491a0566633",
-  "artifact_manifest_sha256": "c6c40d52df8d40d45b5894f65f953e2758d6c3b523b17e6c9bf5295bd413128d",
+  "build_id": "pf07-build-ff2e0bdbc1e2e54502fc",
+  "artifact_manifest_sha256": "925b96056870997f31f8807e4a429b6e88847ba5572f793e304340ba588f757a",
   "locale": "ko_KR",
   "media_kind": "failure-recovery",
-  "total_seconds": 25.067,
+  "total_seconds": 24.333,
   "time_compression": false,
   "chapters": [
     {
       "event": "OUTBOX_PENDING",
-      "at_seconds": 1.308,
+      "at_seconds": 1.307,
       "observation": "status_pending",
       "label": "처리를 기다리는 주문"
     },
     {
       "event": "FAILURE_WORKER_RUN",
-      "at_seconds": 3.114,
+      "at_seconds": 3.117,
       "observation": "visible_terminal_failure_worker_exit_zero",
       "label": "오류 상황 재현"
     },
     {
       "event": "FAILED",
-      "at_seconds": 7.001,
+      "at_seconds": 7.234,
       "observation": "operator_attention_visible",
       "label": "확인이 필요한 주문"
     },
     {
       "event": "NORMAL_SCENARIO",
-      "at_seconds": 15.358,
+      "at_seconds": 14.453,
       "observation": "normal_processing_restored",
       "label": "정상 처리로 전환"
     },
     {
       "event": "MANUAL_RETRY",
-      "at_seconds": 18.517,
+      "at_seconds": 17.632,
       "observation": "manual_retry_scheduled",
       "label": "다시 처리"
     },
     {
       "event": "RECOVERY_WORKER_RUN",
-      "at_seconds": 20.323,
+      "at_seconds": 19.439,
       "observation": "visible_terminal_recovery_worker_exit_zero",
       "label": "처리 재개"
     },
     {
       "event": "RECOVERED",
-      "at_seconds": 24.2,
+      "at_seconds": 23.417,
       "observation": "status_recovered",
       "label": "복구 완료"
     }

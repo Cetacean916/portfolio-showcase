@@ -1,9 +1,9 @@
 {
   "schema": "pf07.guided-service-tour.v1",
-  "package_version": "1.0.5",
+  "package_version": "1.0.6",
   "artifact_id": "pf07-linux-x86_64",
-  "build_id": "pf07-build-900537cb1491a0566633",
-  "artifact_manifest_sha256": "c6c40d52df8d40d45b5894f65f953e2758d6c3b523b17e6c9bf5295bd413128d",
+  "build_id": "pf07-build-ff2e0bdbc1e2e54502fc",
+  "artifact_manifest_sha256": "925b96056870997f31f8807e4a429b6e88847ba5572f793e304340ba588f757a",
   "locale": "ko_KR",
   "viewport": {
     "width": 1440,
@@ -11,38 +11,38 @@
   },
   "full_content_view": true,
   "time_compression": false,
-  "total_seconds": 86.214,
+  "total_seconds": 110.456,
   "chapters": [
     {
       "seconds": 0,
       "label": "상점과 주문 운영을 한곳에서 시작합니다."
     },
     {
-      "seconds": 6.781,
+      "seconds": 11.092,
       "label": "고객이 처음 만나는 상점입니다."
     },
     {
-      "seconds": 28.214,
+      "seconds": 37.056,
       "label": "제품을 비교하고 선택합니다."
     },
     {
-      "seconds": 35.647,
+      "seconds": 48.709,
       "label": "선택한 제품을 자세히 확인합니다."
     },
     {
-      "seconds": 50.225,
+      "seconds": 67.618,
       "label": "선택한 제품을 주문 전에 확인합니다."
     },
     {
-      "seconds": 56.878,
+      "seconds": 74.341,
       "label": "개인정보 없이 주문을 마칩니다."
     },
     {
-      "seconds": 65.817,
+      "seconds": 83.31,
       "label": "고객의 구매 과정은 여기서 끝납니다."
     },
     {
-      "seconds": 71.963,
+      "seconds": 93.847,
       "label": "이제 운영자가 주문을 확인합니다."
     }
   ]

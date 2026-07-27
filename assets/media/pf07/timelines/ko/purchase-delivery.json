@@ -1,77 +1,77 @@
 {
   "schema": "pf07.focused-public-media.v1",
-  "package_version": "1.0.5",
+  "package_version": "1.0.6",
   "artifact_id": "pf07-linux-x86_64",
-  "build_id": "pf07-build-900537cb1491a0566633",
-  "artifact_manifest_sha256": "c6c40d52df8d40d45b5894f65f953e2758d6c3b523b17e6c9bf5295bd413128d",
+  "build_id": "pf07-build-ff2e0bdbc1e2e54502fc",
+  "artifact_manifest_sha256": "925b96056870997f31f8807e4a429b6e88847ba5572f793e304340ba588f757a",
   "locale": "ko_KR",
   "media_kind": "purchase-delivery",
-  "total_seconds": 62.067,
+  "total_seconds": 48.933,
   "time_compression": false,
   "chapters": [
     {
       "event": "LAUNCH_HUB",
-      "at_seconds": 1.308,
+      "at_seconds": 1.313,
       "observation": "package_hub_ready",
       "label": "서비스 준비 완료"
     },
     {
       "event": "LIVE_STOREFRONT",
-      "at_seconds": 8.023,
+      "at_seconds": 8.169,
       "observation": "home_visible",
       "label": "상점 둘러보기"
     },
     {
       "event": "SHOP_OPENED",
-      "at_seconds": 13.997,
+      "at_seconds": 14.13,
       "observation": "shop_visible",
       "label": "제품 살펴보기"
     },
     {
       "event": "PRODUCT_SELECTED",
-      "at_seconds": 17.999,
+      "at_seconds": 18.167,
       "observation": "product_page_visible",
       "label": "제품 선택"
     },
     {
       "event": "CART_READY",
-      "at_seconds": 23.421,
+      "at_seconds": 23.652,
       "observation": "cart_contains_product",
       "label": "주문 전 확인"
     },
     {
       "event": "CHECKOUT_INPUT",
-      "at_seconds": 27.374,
+      "at_seconds": 27.628,
       "observation": "synthetic_checkout_input_visible",
       "label": "안전한 데모 주문"
     },
     {
       "event": "ORDER_RECEIVED",
-      "at_seconds": 31.356,
+      "at_seconds": 31.622,
       "observation": "woocommerce_confirmation_visible",
       "label": "주문 접수 완료"
     },
     {
       "event": "OUTBOX_PENDING",
-      "at_seconds": 35.16,
+      "at_seconds": 35.483,
       "observation": "status_pending",
       "label": "운영 목록에 도착"
     },
     {
       "event": "WORKER_RUN",
-      "at_seconds": 38.467,
+      "at_seconds": 38.79,
       "observation": "visible_terminal_foreground_worker_exit_zero",
       "label": "주문 처리"
     },
     {
       "event": "ADMIN_COMPLETED",
-      "at_seconds": 42.458,
+      "at_seconds": 43.299,
       "observation": "status_completed",
       "label": "처리 완료"
     },
     {
       "event": "INTEGRATION_RESULT",
-      "at_seconds": 45.606,
+      "at_seconds": 46.446,
       "observation": "order_result_visible",
       "label": "필요한 정보 전달 완료"
     }

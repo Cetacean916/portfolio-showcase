@@ -87,70 +87,45 @@
       [`${currentUi}/operator-retrying-desktop.png`, laneLabels[4]],
       [`${currentUi}/operator-recovered-desktop.png`, laneLabels[5]],
     ];
-    const recoveryStateDetails = language === "en"
-      ? ["The order reaches every required destination normally.", "A temporary problem keeps the same order waiting for another attempt.", "Processing resumes from the unfinished step without repeating completed work."]
-      : ["주문이 필요한 곳까지 한 번에 전달됩니다.", "일시적인 문제가 생기면 같은 주문을 유지한 채 다시 처리할 때를 기다립니다.", "이미 끝난 작업은 반복하지 않고 멈춘 단계부터 이어서 완료합니다."];
-    const connectedStateDetails = language === "en"
-      ? ["Customer details reach the customer record.", "The completed order reaches the sales record.", "The team receives the order notification it needs."]
-      : ["고객 정보는 고객 기록으로 전달됩니다.", "완료된 주문은 거래 기록으로 이어집니다.", "팀에는 필요한 주문 알림이 도착합니다."];
     const releaseDownloads = project.refinement.releaseAssets.map((asset, index) => `<a class="pf07-download" href="${escape(asset.url)}" target="_blank" rel="noopener" aria-label="${escape(copy.downloadLabels[index])}: ${escape(asset.filename)}"><span>${String(index + 1).padStart(2, "0")}</span><strong>${escape(copy.downloadLabels[index])}</strong><code>${escape(asset.filename)}</code><small>SHA-256 ${escape(asset.sha256.slice(0, 16))}…</small><b>${escape(copy.downloadAction)} ↗</b></a>`).join("");
     const guidedMedia = mediaCard(copy.media.items[0], true);
     const detailedMedia = copy.media.items.slice(1).map((item) => mediaCard(item)).join("");
     const releaseAction = project.refinement.releaseUrl
       ? `<a class="text-link" href="${escape(project.refinement.releaseUrl)}" target="_blank" rel="noopener">${escape(copy.releaseAction)} ↗</a>`
       : "";
-    const implementationTitle = language === "en"
-      ? "After checkout, every order remains clear and actionable"
-      : "주문이 끝난 뒤에도, 진행 상황을 놓치지 않도록.";
-    const implementationIntro = language === "en"
-      ? "The customer journey ends cleanly at order confirmation. From there, operators can see what has completed, what still needs attention, and where to resume without repeating finished work."
-      : "고객의 구매 경험은 주문 확인에서 깔끔하게 끝납니다. 그 뒤 운영자는 완료된 일과 남은 조치를 구분하고, 끝난 처리를 반복하지 않은 채 필요한 지점부터 이어갈 수 있습니다.";
     const sectionEyebrows = language === "en"
       ? {
-          continuity: "ORDER CONTINUITY",
-          gap: "WHEN STATUS DISAPPEARS",
-          answer: "WITH OFFSET",
-          path: "AFTER CHECKOUT",
-          recovery: "WHEN PROCESSING PAUSES",
-          connections: "ONLY WHAT OPERATIONS NEED",
           delivery: "READY TO RUN",
           fit: "PROJECT FIT",
         }
       : {
-          continuity: "ORDER CONTINUITY",
-          gap: "운영의 빈틈",
-          answer: "이어지는 주문 운영",
-          path: "주문 완료 이후",
-          recovery: "처리가 잠시 멈췄을 때",
-          connections: "운영에 필요한 정보만",
           delivery: "바로 시작할 수 있도록",
           fit: "프로젝트 적합성",
         };
     const releaseIdentityLabel = language === "en" ? "CURRENT PUBLIC RELEASE" : "현재 공개 배포판";
     const technicalLinks = [
-      [copy.sourceAction, project.refinement.repositoryUrl],
+      [copy.sourceAction, project.refinement.sourceUrl],
       [copy.releaseAction, project.refinement.releaseUrl],
+      [copy.evidenceLabels?.[6], project.refinement.evidenceUrls?.[6]],
       [copy.mediaProofAction, "assets/media/pf07/execution-proof.json"],
     ].filter(([, url]) => Boolean(url)).map(([label, url]) => `<a href="${escape(url)}" target="_blank" rel="noopener"><span>${escape(label)}</span><b>${escape(copy.evidenceAction)}</b></a>`).join("");
     const laneStep = (items) => `<ol class="pf07-lane-steps">${items.map(([title, text], index) => `<li><span>${String(index + 1).padStart(2, "0")}</span><div><h4>${escape(title)}</h4><p>${escape(text)}</p></div></li>`).join("")}</ol>`;
 
     root.innerHTML = `<article class="pf07-case case-page" data-pf07-case>
       <header class="pf07-hero">
-        <div class="pf07-hero-copy"><a class="breadcrumb" href="index.html#work">${escape(copy.breadcrumb)}</a><p class="eyebrow">${escape(copy.eyebrow)}</p><h1><span class="pf07-product-name">OFFSET / COMMERCE + OPERATIONS</span>${escape(copy.title)}</h1><p class="pf07-lead">${escape(copy.lead)}</p><p class="pf07-summary">${escape(copy.summary)}</p><div class="pf07-actions"><a class="primary-button link-button" href="#service-overview">${escape(copy.overviewAction)}</a>${releaseAction}<a class="text-link" href="${escape(project.refinement.repositoryUrl)}" target="_blank" rel="noopener">${escape(copy.sourceAction)} ↗</a></div></div>
+        <div class="pf07-hero-copy"><a class="breadcrumb" href="index.html#work">${escape(copy.breadcrumb)}</a><p class="eyebrow">${escape(copy.eyebrow)}</p><h1><span class="pf07-product-name">OFFSET / COMMERCE + OPERATIONS</span>${escape(copy.title)}</h1><p class="pf07-lead">${escape(copy.lead)}</p><p class="pf07-summary">${escape(copy.summary)}</p><div class="pf07-actions"><a class="primary-button link-button" href="#service-overview">${escape(copy.overviewAction)}</a>${releaseAction}<a class="text-link" href="${escape(project.refinement.sourceUrl)}" target="_blank" rel="noopener">${escape(copy.sourceAction)} ↗</a></div></div>
         <div class="pf07-hero-media"><nav class="pf07-language" aria-label="${escape(copy.languageLabel)}"><a href="case-pf07-ko.html"${language === "ko" ? ' aria-current="page"' : ""}>KO</a><a href="case-pf07-en.html"${language === "en" ? ' aria-current="page"' : ""}>EN</a></nav><figure><picture><source media="(max-width: 760px)" srcset="${escape(heroMobileImage)}"><img src="${escape(heroImage)}" alt="${escape(copy.pageTitle)}"></picture></figure></div>
       </header>
-      <section class="pf07-orientation" aria-labelledby="pf07-orientation-title"><div><p class="eyebrow">${escape(copy.orientation.eyebrow)}</p><h2 id="pf07-orientation-title">${escape(copy.orientation.title)}</h2></div><p>${escape(copy.orientation.body)}</p><dl class="pf07-facts">${copy.facts.map(([value, label]) => `<div><dt>${escape(value)}</dt><dd>${escape(label)}</dd></div>`).join("")}</dl></section>
+      <section class="pf07-orientation" aria-labelledby="pf07-orientation-title"><div class="pf07-orientation-copy"><p class="eyebrow">${escape(copy.orientation.eyebrow)}</p><h2 id="pf07-orientation-title">${escape(copy.orientation.title)}</h2><p>${escape(copy.orientation.body)}</p></div><dl class="pf07-project-summary">${copy.orientation.summary.map(([label, value]) => `<div><dt>${escape(label)}</dt><dd>${escape(value)}</dd></div>`).join("")}</dl></section>
       <section class="pf07-section pf07-guided-media" id="pf07-execution-media" aria-labelledby="pf07-guided-title"><div class="pf07-section-heading"><div><p class="eyebrow">${escape(copy.media.guidedEyebrow)}</p><h2 id="pf07-guided-title">${escape(copy.media.guidedTitle)}</h2></div><p>${escape(copy.media.guidedSummary)}</p></div>${guidedMedia}</section>
       <section class="pf07-section pf07-service-overview" id="service-overview" aria-labelledby="pf07-overview-title"><div class="pf07-section-heading"><div><p class="eyebrow">${escape(copy.overview.eyebrow)}</p><h2 id="pf07-overview-title">${escape(copy.overview.title)}</h2></div><p>${escape(copy.overview.description)}</p></div><div class="pf07-service-lanes"><article class="pf07-role-lane is-shopper"><header><p class="eyebrow">SHOPPER</p><h3>${escape(copy.overview.shopperTitle)}</h3><p>${escape(copy.overview.shopperIntro)}</p></header><div class="pf07-lane-visuals">${figures(shopperFigures, "pf07-lane-figure")}</div>${laneStep(copy.overview.shopperSteps)}</article><div class="pf07-role-handoff"><span>ORDER COMPLETE</span><p>${escape(copy.overview.handoff)}</p></div><article class="pf07-role-lane is-operator"><header><p class="eyebrow">OPERATOR</p><h3>${escape(copy.overview.operatorTitle)}</h3><p>${escape(copy.overview.operatorIntro)}</p></header><div class="pf07-lane-visuals">${figures(operatorFigures, "pf07-lane-figure")}</div>${laneStep(copy.overview.operatorSteps)}</article></div></section>
       <section class="pf07-section pf07-detailed-media" aria-labelledby="pf07-detail-title"><div class="pf07-section-heading"><div><p class="eyebrow">${escape(copy.media.detailEyebrow)}</p><h2 id="pf07-detail-title">${escape(copy.media.detailTitle)}</h2></div><p>${escape(copy.media.detailSummary)}</p></div><div class="pf07-media-grid">${detailedMedia}</div></section>
-      <section class="pf07-section pf07-implementation" aria-labelledby="pf07-implementation-title"><div class="pf07-section-heading"><div><p class="eyebrow">${escape(sectionEyebrows.continuity)}</p><h2 id="pf07-implementation-title">${escape(implementationTitle)}</h2></div><p>${escape(implementationIntro)}</p></div><div class="pf07-problem-solution"><article><p class="eyebrow">${escape(sectionEyebrows.gap)}</p><h3>${escape(copy.problemTitle)}</h3><p>${escape(copy.problem)}</p></article><article><p class="eyebrow">${escape(sectionEyebrows.answer)}</p><h3>${escape(copy.solutionTitle)}</h3><p>${escape(copy.solution)}</p></article></div></section>
-      <section class="pf07-section pf07-path" id="delivery-path"><div class="pf07-section-heading"><div><p class="eyebrow">${escape(sectionEyebrows.path)}</p><h2>${escape(copy.pathTitle)}</h2></div><p>${escape(copy.pathIntro)}</p></div><div class="pf07-path-steps">${cards(copy.pathSteps.map(([, title, text]) => [title, text]), "pf07-step")}</div></section>
-      <section class="pf07-section pf07-observation"><div class="pf07-section-heading"><div><p class="eyebrow">${escape(sectionEyebrows.recovery)}</p><h2>${escape(copy.recoveryTitle)}</h2></div><p>${escape(copy.recoveryIntro)}</p></div><div class="pf07-state-grid">${cards(copy.recoveryLabels.map((label, index) => [label, recoveryStateDetails[index]]), "pf07-state")}</div></section>
-      <section class="pf07-section pf07-connected"><div class="pf07-section-heading"><div><p class="eyebrow">${escape(sectionEyebrows.connections)}</p><h2>${escape(copy.connectedTitle)}</h2></div><p>${escape(copy.connectedIntro)}</p></div><div class="pf07-connected-grid">${cards(copy.connectedLabels.map((label, index) => [label, connectedStateDetails[index]]), "pf07-connected-state")}</div></section>
-      <section class="pf07-section pf07-delivery"><div class="pf07-section-heading"><div><p class="eyebrow">${escape(sectionEyebrows.delivery)}</p><h2>${escape(copy.packageTitle)}</h2></div><p>${escape(copy.packageIntro)}</p></div><aside class="pf07-candidate-state" data-delivery-release-boundary><b>${escape(releaseIdentityLabel)}</b><code>${escape(project.refinement.currentDelivery.releaseTag)}</code><span>${escape(copy.releaseAvailability)}</span></aside><div class="pf07-package-grid">${cards(copy.packages, "pf07-package")}</div><div class="pf07-download-grid" aria-label="${escape(copy.downloadAction)}">${releaseDownloads}</div></section>
+      <section class="pf07-section pf07-operations" id="delivery-path" aria-labelledby="pf07-operations-title"><div class="pf07-section-heading"><div><p class="eyebrow">${escape(copy.operations.eyebrow)}</p><h2 id="pf07-operations-title">${escape(copy.operations.title)}</h2></div><p>${escape(copy.operations.description)}</p></div><div class="pf07-operation-grid">${copy.operations.items.map(([title, text, meta], index) => `<article><span>${String(index + 1).padStart(2, "0")}</span><small>${escape(meta)}</small><h3>${escape(title)}</h3><p>${escape(text)}</p></article>`).join("")}</div></section>
+      <section class="pf07-section pf07-delivery"><div class="pf07-section-heading"><div><p class="eyebrow">${escape(sectionEyebrows.delivery)}</p><h2>${escape(copy.packageTitle)}</h2></div><p>${escape(copy.packageIntro)}</p></div><aside class="pf07-candidate-state" data-delivery-release-boundary><b>${escape(releaseIdentityLabel)}</b><code>${escape(project.refinement.currentDelivery.releaseTag)}</code><span>${escape(copy.releaseAvailability)}</span></aside><div class="pf07-package-grid">${cards(copy.packages, "pf07-package")}</div><details class="pf07-downloads"><summary><span>${escape(copy.downloadGroupTitle)}</span><small>${escape(copy.downloadGroupIntro)}</small></summary><div class="pf07-download-grid" aria-label="${escape(copy.downloadAction)}">${releaseDownloads}</div></details></section>
       <section class="pf07-section pf07-scope"><div class="pf07-section-heading"><div><p class="eyebrow">${escape(sectionEyebrows.fit)}</p><h2>${escape(copy.scopeTitle)}</h2></div></div><div class="pf07-scope-grid"><article><h3>${escape(copy.fitTitle)}</h3><ul>${list(copy.fit)}</ul></article><article><h3>${escape(copy.nonFitTitle)}</h3><ul>${list(copy.nonFit)}</ul></article></div></section>
       <details class="pf07-technical-details"><summary><span>${escape(copy.detailsTitle)}</span><small>${escape(copy.detailsIntro)}</small></summary><div class="evidence-link-grid">${technicalLinks}</div></details>
       <aside class="pf07-boundary"><b>${escape(copy.boundaryTitle)}</b><p>${escape(copy.boundary)}</p></aside>
+      <section class="pf07-inquiry" aria-labelledby="pf07-inquiry-title"><div><p class="eyebrow">${escape(copy.inquiry.eyebrow)}</p><h2 id="pf07-inquiry-title">${escape(copy.inquiry.title)}</h2><p>${escape(copy.inquiry.body)}</p></div><div class="copy-control pf07-inquiry-action" data-copy-control><button class="primary-button" type="button" data-copy-brief aria-describedby="pf07-inquiry-status">${escape(copy.inquiry.action)}</button><p class="copy-status" id="pf07-inquiry-status" data-copy-status role="status" aria-live="polite"></p></div></section>
       <nav class="case-bottom-nav" aria-label="${escape(copy.nav.menu)}"><a class="primary-button link-button" href="index.html#work">${escape(copy.nav.work)}</a><a class="text-link" href="inquiry-automation.html">${escape(copy.nav.service)}</a></nav>
     </article>`;
     root.querySelectorAll("[data-video-target][data-video-start]").forEach((button) => {

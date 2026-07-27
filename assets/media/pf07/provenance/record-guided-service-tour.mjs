@@ -31,11 +31,11 @@ const artifactManifestBytes = await fsp.readFile(artifactManifestPath);
 const artifactManifest = JSON.parse(artifactManifestBytes.toString("utf8"));
 if (
   artifactManifest.schema !== "pf07.artifact-manifest.v1"
-  || artifactManifest.package_version !== "1.0.5"
+  || artifactManifest.package_version !== "1.0.6"
   || typeof artifactManifest.artifact_id !== "string"
   || typeof artifactManifest.build_id !== "string"
 ) {
-  throw new Error("the guided tour requires an exact PF07 1.0.5 distribution manifest");
+  throw new Error("the guided tour requires an exact PF07 1.0.6 distribution manifest");
 }
 const artifactManifestSha256 = crypto
   .createHash("sha256")
@@ -188,6 +188,137 @@ async function showPageFromTopToBottom(page, pause = 1200) {
   await wait(700);
 }
 
+async function captureOverviewPage(page, target) {
+  await page.goto(target, { waitUntil: "networkidle" });
+  await wait(500);
+  return page.screenshot({ fullPage: true, type: "png" });
+}
+
+async function showFullPageOverview(page, screenshot, eyebrow, title, detail) {
+  await page.evaluate(() => {
+    document.querySelector("#offset-tour-caption")?.remove();
+    window.scrollTo({ top: 0, behavior: "auto" });
+  });
+  await wait(500);
+  const source = `data:image/png;base64,${screenshot.toString("base64")}`;
+  await page.evaluate(async ({ source, eyebrow, title, detail }) => {
+    document.querySelector("#offset-page-overview")?.remove();
+    const image = new Image();
+    image.src = source;
+    await image.decode();
+
+    const stage = document.createElement("aside");
+    stage.id = "offset-page-overview";
+    stage.setAttribute("aria-hidden", "true");
+    Object.assign(stage.style, {
+      position: "fixed",
+      inset: "0",
+      zIndex: "2147483647",
+      display: "grid",
+      gridTemplateRows: "auto minmax(0, 1fr)",
+      gap: "18px",
+      padding: "30px 42px 34px",
+      color: "#f4f1e8",
+      background: "#171714",
+      fontFamily: '"Noto Sans KR", "Pretendard", Arial, sans-serif',
+      pointerEvents: "none",
+      boxSizing: "border-box",
+    });
+
+    const heading = document.createElement("header");
+    heading.style.display = "grid";
+    heading.style.gridTemplateColumns = "minmax(0, 1fr) minmax(320px, .72fr)";
+    heading.style.gap = "36px";
+    heading.style.alignItems = "end";
+    const titleGroup = document.createElement("div");
+    const label = document.createElement("span");
+    label.textContent = eyebrow;
+    Object.assign(label.style, {
+      display: "block",
+      color: "#d76643",
+      fontSize: "11px",
+      fontWeight: "800",
+      letterSpacing: ".18em",
+    });
+    const strong = document.createElement("strong");
+    strong.textContent = title;
+    Object.assign(strong.style, {
+      display: "block",
+      marginTop: "8px",
+      fontSize: "28px",
+      lineHeight: "1.2",
+      letterSpacing: "-.03em",
+      wordBreak: "keep-all",
+    });
+    const description = document.createElement("p");
+    description.textContent = detail;
+    Object.assign(description.style, {
+      margin: "0",
+      color: "#bbb8ae",
+      fontSize: "14px",
+      lineHeight: "1.55",
+      wordBreak: "keep-all",
+    });
+    titleGroup.append(label, strong);
+    heading.append(titleGroup, description);
+
+    const availableWidth = Math.max(900, window.innerWidth - 84);
+    const availableHeight = Math.max(460, window.innerHeight - 172);
+    const ratio = image.naturalHeight / image.naturalWidth;
+    let columns = 1;
+    for (; columns < 6; columns += 1) {
+      const columnWidth = availableWidth / columns;
+      const segmentHeight = ratio * columnWidth / columns;
+      if (segmentHeight <= availableHeight) break;
+    }
+    const columnWidth = Math.floor(availableWidth / columns);
+    const scaledHeight = ratio * columnWidth;
+    const segmentHeight = Math.min(availableHeight, scaledHeight / columns);
+
+    const board = document.createElement("div");
+    Object.assign(board.style, {
+      display: "flex",
+      width: `${columnWidth * columns}px`,
+      height: `${segmentHeight}px`,
+      alignSelf: "center",
+      justifySelf: "center",
+      overflow: "hidden",
+      border: "1px solid rgba(244, 241, 232, .28)",
+      background: "#f4f1e8",
+      boxShadow: "0 24px 70px rgba(0, 0, 0, .34)",
+    });
+    for (let index = 0; index < columns; index += 1) {
+      const strip = document.createElement("div");
+      Object.assign(strip.style, {
+        position: "relative",
+        width: `${columnWidth}px`,
+        height: `${segmentHeight}px`,
+        overflow: "hidden",
+        borderLeft: index === 0 ? "0" : "1px solid rgba(23, 23, 20, .18)",
+        boxSizing: "border-box",
+      });
+      const segment = document.createElement("img");
+      segment.src = source;
+      segment.alt = "";
+      Object.assign(segment.style, {
+        position: "absolute",
+        top: `${-index * segmentHeight}px`,
+        left: "0",
+        width: `${columnWidth}px`,
+        height: "auto",
+        maxWidth: "none",
+      });
+      strip.append(segment);
+      board.append(strip);
+    }
+    stage.append(heading, board);
+    document.documentElement.append(stage);
+  }, { source, eyebrow, title, detail });
+  await wait(3200);
+  await page.evaluate(() => document.querySelector("#offset-page-overview")?.remove());
+  await wait(500);
+}
+
 async function clickAndSettle(locator, page) {
   await locator.scrollIntoViewIfNeeded();
   await locator.hover();
@@ -239,6 +370,19 @@ async function recordLocale(browser, hub, locale) {
   await packageCommand("language", locale);
   await packageCommand("reset-demo", "--confirm=RESET PF07 DEMO");
 
+  const overviewContext = await browser.newContext({
+    viewport: { width: 1440, height: 900 },
+    deviceScaleFactor: 1,
+  });
+  const overviewPage = await overviewContext.newPage();
+  overviewPage.setDefaultTimeout(45000);
+  const overviews = {
+    hub: await captureOverviewPage(overviewPage, hub.url),
+    store: await captureOverviewPage(overviewPage, `${baseUrl}/`),
+    catalog: await captureOverviewPage(overviewPage, `${baseUrl}/shop/`),
+    product: await captureOverviewPage(overviewPage, `${baseUrl}/product/offset-dock/`),
+  };
+
   const rawVideoDirectory = path.join(outputRoot, `.raw-${slug}-${Date.now()}`);
   await fsp.mkdir(rawVideoDirectory, { recursive: true });
   const context = await browser.newContext({
@@ -276,23 +420,27 @@ async function recordLocale(browser, hub, locale) {
 
   chapter(markers, startedAt, words.hub[1]);
   await page.goto(hub.url, { waitUntil: "networkidle" });
+  await showFullPageOverview(page, overviews.hub, ...words.hub);
   await overlay(page, ...words.hub);
   await showPageFromTopToBottom(page, 950);
 
   chapter(markers, startedAt, words.store[1]);
   await page.goto(`${baseUrl}/`, { waitUntil: "networkidle" });
+  await showFullPageOverview(page, overviews.store, ...words.store);
   await overlay(page, ...words.store);
   await page.screenshot({ path: poster });
   await showPageFromTopToBottom(page, 1250);
 
   chapter(markers, startedAt, words.catalog[1]);
   await page.goto(`${baseUrl}/shop/`, { waitUntil: "networkidle" });
+  await showFullPageOverview(page, overviews.catalog, ...words.catalog);
   await overlay(page, ...words.catalog);
   await showPageFromTopToBottom(page, 1200);
 
   chapter(markers, startedAt, words.product[1]);
   const product = page.locator('a[href*="/product/offset-dock/"]').first();
   await clickAndSettle(product, page);
+  await showFullPageOverview(page, overviews.product, ...words.product);
   await overlay(page, ...words.product);
   await showPageFromTopToBottom(page, 1200);
   await page.evaluate(() => window.scrollTo({ top: 0, behavior: "smooth" }));
@@ -324,6 +472,19 @@ async function recordLocale(browser, hub, locale) {
   await showPageFromTopToBottom(page, 1100);
   await wait(1200);
 
+  await overviewPage.goto(`${baseUrl}/wp-login.php`, { waitUntil: "networkidle" });
+  await overviewPage.locator("#user_login").fill(runtime.PF07_ADMIN_USER);
+  await overviewPage.locator("#user_pass").fill(runtime.PF07_ADMIN_PASSWORD);
+  await Promise.all([
+    overviewPage.waitForLoadState("domcontentloaded"),
+    overviewPage.locator("#wp-submit").click(),
+  ]);
+  overviews.operator = await captureOverviewPage(
+    overviewPage,
+    `${baseUrl}/wp-admin/admin.php?page=oddroom-orderops`,
+  );
+  await overviewContext.close();
+
   chapter(markers, startedAt, words.operator[1]);
   await page.goto(`${baseUrl}/wp-login.php`, { waitUntil: "networkidle" });
   await page.locator("#user_login").fill(runtime.PF07_ADMIN_USER);
@@ -333,6 +494,7 @@ async function recordLocale(browser, hub, locale) {
     page.locator("#wp-submit").click(),
   ]);
   await page.goto(`${baseUrl}/wp-admin/admin.php?page=oddroom-orderops`, { waitUntil: "networkidle" });
+  await showFullPageOverview(page, overviews.operator, ...words.operator);
   await overlay(page, ...words.operator);
   await showPageFromTopToBottom(page, 1350);
   await wait(1800);
