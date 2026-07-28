@@ -1,25 +1,96 @@
 # Junsoo Work Index
 
-OddRoom, PF01, PF02, PF03, PF04, PF06의 화면, 실행 근거, 포함·제외 범위를 공개하는 정적 포트폴리오 사이트입니다. PF01~PF04는 브라우저에서 직접 조작하는 공개 샘플 체험판을 제공하며, PF05는 후속 작업으로 제외합니다.
+정적 포트폴리오 공개 사이트입니다. 프로젝트 데이터는
+`assets/js/projects.js`에서 관리하고, PF07은 한국어·영문 전용 사례
+페이지를 사용합니다.
 
-프로젝트 데이터는 `assets/js/projects.js`에 모아 이후 사례를 추가할 수 있게 했습니다. 각 사례는 `case.html?id=<project>`에서 같은 구조로 렌더링되고, 체험판은 `demos/pf01/`부터 `demos/pf04/`까지 독립된 전체 화면 도구로 실행됩니다. PF07은 공개 저장소와 redacted evidence, 실제 입력·WP-CLI·컨테이너 동작·상태 전이를 연속 녹화한 61.867초 walkthrough와 27.867초 복구 clip, proof scorecard, claims boundary를 갖춘 일곱 번째 공개 사례이며 기존 6건 등록 manifest에는 추가하지 않습니다. `inquiry-automation.html`은 PF02 접수·검증·저장·알림을 기본 흐름으로, PF01 AI 분류와 PF04 승인·관리 화면을 선택 확장으로 정리한 서비스 진입 페이지입니다.
+## PF07의 현재 공개 경계
 
-PF01은 비식별 합성 문의를 만들거나 사용자가 직접 작성한 문의를 키워드 점수 규칙으로 분류합니다. 실제 제작에서는 의뢰인이 제공하거나 사용을 승인한 AI API, 사내 API 또는 온프레미스 모델로 교체·연동할 수 있습니다. PF02는 사용자가 허용한 경우 비식별 처리 결과를 실제 로컬 브라우저 알림으로 표시합니다. 공개 체험판은 실제 AI·Sheets·Slack·Email·업무 서버에 연결되지 않습니다. 사이트의 `문의 내용 작성 양식 복사` 버튼은 외부 연락처로 이동하지 않고 플랫폼 중립적인 요구사항 양식만 복사하며, 성공·실패 안내를 클릭 위치에서 제공합니다.
+- 현재 제품 전달: `1.0.8 / pf07-v1.0.8`
+- 현재 공개 소스:
+  `db83775222f840df2429937e6d3baa73af42a611`
+- 제품 Release:
+  <https://github.com/Cetacean916/oddroom-woo-orderops/releases/tag/pf07-v1.0.8>
+- 한국어 사례:
+  <https://cetacean916.github.io/portfolio-showcase/case-pf07-ko.html>
+- English case:
+  <https://cetacean916.github.io/portfolio-showcase/case-pf07-en.html>
 
-## 자산 동기화와 검증
+PF07 페이지의 구매·운영 영상과 백엔드 수락 점수는 정확한 1.0.6 실행
+기록입니다. 현재 다운로드·제어 갱신·게시 후 영수증은 1.0.8
+전달 근거입니다. 두 identity를 합치거나 영상을 1.0.8 기록으로
+이름 바꾸면 안 됩니다.
+
+## 로컬에서 실제 페이지 보기
+
+이 폴더에서 정적 서버를 실행합니다.
 
 ```bash
-npm ci
-npm run sync
-npm test
+python3 -m http.server 4173 --bind 127.0.0.1
 ```
 
-- `sync`: `등록 준비/00-크몽`의 검증 이미지 24장, PF01~PF04 현행 영상 포스터 4장, 공개 영상 5개를 임시 스테이징에서 검증한 뒤 공개 폴더로 동기화
-- `validate`: 프로젝트 7개, 데모 4개, PNG·영상, 재귀 링크, 외부 요청, 민감 경로, PF05 제외 여부를 검증하고 PF07 영상은 전체 decode·프레임 해시·동적 샘플·OCR 상태 전환까지 독립 확인
-- `smoke`: 기존 페이지와 PF01~PF04 데모의 데스크톱·모바일 화면, 오버플로, 텍스트 잘림, 키보드 접근, 핵심 기능과 다운로드를 실제 브라우저에서 검증
+브라우저에서 다음 주소를 확인합니다.
 
-새 clone에서는 반드시 `npm ci`를 먼저 실행합니다. 이 단계가 PF07 의미 검증에 필요한 고정 버전 Tesseract.js와 오프라인 영어 OCR 모델을 설치하며, 시스템에는 `ffmpeg`와 `ffprobe`가 있어야 합니다.
+- <http://127.0.0.1:4173/case-pf07-ko.html>
+- <http://127.0.0.1:4173/case-pf07-en.html>
 
-PF01~PF03 정적 이미지는 검토 승인된 현행 체험 영상의 입력·결과·근거 프레임에서 생성합니다. 생성기와 검증기는 데모 소스 해시, 영상 보고서, 대표 프레임, 등록 이미지, 공개 이미지가 한 체인으로 일치하는지 확인합니다.
+디자인 변경은 먼저 실제 페이지를 완성한 뒤 데스크톱·모바일 화면을
+직접 보고 판단합니다. 각 작업의 1차 완성 전에는 검증기나 기계적
+판정을 사용하지 않습니다.
 
-공개 대상 파일은 `index.html`, `case.html`, `inquiry-automation.html`, 정적 사이트 루트 파일, `assets/`, `demos/`, `.nojekyll`, `robots.txt`, `sitemap.xml`, `site.webmanifest`입니다. `scripts/`와 `validation/`은 원본 검증용이며 배포본에서는 제외할 수 있습니다.
+## 자산 동기화
+
+`npm run sync`는 등록 준비 원본과 현재 PF07 공개 미디어를 다시
+`assets/media/`에 동기화하는 유지보수 명령입니다.
+
+```bash
+npm run sync
+```
+
+이 명령은 자산 폴더를 갱신하므로, 정확한 원본 경로와 변경 범위를
+확인한 작업에서만 사용합니다. PF07 실행 미디어는
+`assets/media/pf07/media-manifest.json`과
+`current-ui-manifest.json`에 기록된 1.0.6 실행본을 보존합니다.
+
+## 구형 검증 도구
+
+다음 명령은 PF07 1.0.3 시기의 manifest·CASE gallery·영상 규격에
+고정된 역사적 도구입니다.
+
+```bash
+npm run legacy:validate
+npm run legacy:smoke
+```
+
+현재 PF07이나 전체 사이트의 완료 판정에 사용하면 안 됩니다. 해당
+도구를 현대화하는 별도 작업에서만 실행하세요. 과거 실행 결과 JSON은
+현행 PASS처럼 오인되지 않도록 현재 트리에서 제거했으며 Git 이력에는
+남아 있습니다.
+
+현재 공개 변경의 최소 후점검은 다음 범위로 제한합니다.
+
+- 변경한 JavaScript와 JSON의 구문
+- 페이지가 참조하는 실제 파일과 공개 URL
+- 한국어·영문 데스크톱·모바일 직접 화면
+- 브라우저 콘솔과 네트워크의 변경 면 오류
+- 공개 Pages가 승인된 Git 커밋과 같은 내용을 제공하는지 여부
+
+후점검은 구현을 대신하지 않으며, 오래된 도구를 통과시키기 위해
+페이지나 증거 identity를 축소·변형하지 않습니다.
+
+## 공개와 비공개 경계
+
+공개 대상은 정적 사이트 루트, `assets/`, `demos/`, `.nojekyll`,
+`robots.txt`, `sitemap.xml`, `site.webmanifest`입니다.
+
+다음 항목은 공개하면 안 됩니다.
+
+- 등록용 비공개 문구와 내부 보고서
+- PF07 런타임 상태·복구 키·자격증명·원본 비공개 증거
+- 로컬 절대 경로가 들어간 로그와 스크린샷
+- 임시 브라우저 프로필·캐시·검증 산출물
+
+Git 작업은 등록된 curated Git worktree에서만 하고, 별도의 비-Git
+편집 원본을 Git worktree로 바꾸지 않습니다. 정확한 로컬 경로와
+공개 경계는 비공개 상위 레지스트리에서 확인하며, 저장소 안에서는
+`GOVERNANCE.md`를 따릅니다.

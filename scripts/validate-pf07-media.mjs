@@ -1,3 +1,6 @@
+// HISTORICAL TOOL: this deep media validator is bound to the PF07 1.0.3
+// manifest/proof schema. Current public execution media remains an exact 1.0.6
+// record and must not be relabelled or judged by this contract.
 import crypto from "node:crypto";
 import fs from "node:fs/promises";
 import path from "node:path";

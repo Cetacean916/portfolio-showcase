@@ -9,9 +9,8 @@
     "approve:pf01": "node scripts/record-pf01-public-demo-video.mjs --approve",
     "approve:pf02": "node scripts/record-pf02-public-demo-video.mjs --approve",
     "sync": "bash scripts/sync-public-assets.sh",
-    "validate": "node scripts/validate-site.mjs",
-    "smoke": "node scripts/smoke-site.mjs",
-    "test": "npm run validate && npm run smoke"
+    "legacy:validate": "node scripts/validate-site.mjs",
+    "legacy:smoke": "node scripts/smoke-site.mjs"
   },
   "devDependencies": {
     "@tesseract.js-data/eng": "1.0.0",

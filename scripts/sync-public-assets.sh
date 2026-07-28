@@ -50,4 +50,4 @@ mkdir -p "${stage}/pf07"
 rsync --archive "${pf07_media}/" "${stage}/pf07/"
 
 rsync --archive --delete-delay --delay-updates "${stage}/" "${ROOT_DIR}/assets/media/"
-echo "PUBLIC_ASSETS_SYNCED: 7 cases, release-bound PF07 1.0.3 media preserved, registration manifest retained at 6 cases"
+echo "PUBLIC_ASSETS_SYNCED: 7 cases, exact PF07 1.0.6 runtime media preserved, registration manifest retained at 6 cases"
