@@ -2126,7 +2126,7 @@
     {
       "candidate_relative_path": "README.md",
       "classification": "public-guidance-and-boundary",
-      "sha256": "6edab0e1dd2fd8ea0f9eccd26c206fd3afb34d745964eaf380cde343aae63490"
+      "sha256": "69d1fd7d88544d317b432ac943f6e61e151028f008d2898ff4c2c9abfbc757d2"
     },
     {
       "candidate_relative_path": "third-party-notices/LUCIDE-LICENSE.txt",
@@ -2606,7 +2606,7 @@
     },
     {
       "relative_path": "README.md",
-      "sha256": "6edab0e1dd2fd8ea0f9eccd26c206fd3afb34d745964eaf380cde343aae63490"
+      "sha256": "69d1fd7d88544d317b432ac943f6e61e151028f008d2898ff4c2c9abfbc757d2"
     },
     {
       "relative_path": "runner/RUN-001_windows-1024.png",
