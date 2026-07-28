@@ -1,5 +1,8 @@
 import { createServer } from "node:http";
 import { mkdtempSync, rmSync } from "node:fs";
+// HISTORICAL TOOL: PF07 assertions in this multi-project smoke run are frozen
+// to the former CASE gallery and 1.0.3 media layout. It is not a current
+// completion gate. Use only while deliberately modernizing the tool itself.
 import fs from "node:fs/promises";
 import path from "node:path";
 import { spawn } from "node:child_process";

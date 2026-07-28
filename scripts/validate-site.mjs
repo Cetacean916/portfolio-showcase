@@ -1,3 +1,6 @@
+// HISTORICAL TOOL: PF07 assertions in this multi-project validator are frozen
+// to the 1.0.3-era page and media contract. It is not a current completion
+// gate. Use only while deliberately modernizing the tool itself.
 import crypto from "node:crypto";
 import fs from "node:fs/promises";
 import path from "node:path";
