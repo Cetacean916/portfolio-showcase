@@ -1,0 +1,140 @@
+{
+  "schema": "pf07.post-publish-receipt.v1",
+  "case_id": "pf07",
+  "classification": "PUBLIC_SANITIZED_OBSERVATION",
+  "status": "PASS",
+  "reviewed_at_utc": "2026-07-28T15:52:49Z",
+  "scope": "Post-publish readback of the immutable PF07 1.0.7 release. No tag or release asset was changed.",
+  "delivery_identity": {
+    "version": "1.0.7",
+    "tag": "pf07-v1.0.7",
+    "annotated_tag_object": "57a59e7bc22a44c718175df816ead4e3a7ff4ae0",
+    "tag_signature_verified": false,
+    "tag_signature_reason": "unsigned",
+    "commit": "1b42e6aad9e4d64c6bab2dab70cf72895be2b4e4",
+    "tree": "34a6104878b248bb6649a02a131651924fa23f43",
+    "build_id": "pf07-build-e54194b1253076a8c414",
+    "artifact_set_manifest_sha256": "1586bb529d1b7919d6ba7c1ac2654e26fbcb9ad05e65bbb9aa1b9481327fbf55"
+  },
+  "release_readback": {
+    "url": "https://github.com/Cetacean916/oddroom-woo-orderops/releases/tag/pf07-v1.0.7",
+    "release_id": 361156736,
+    "draft": false,
+    "prerelease": false,
+    "published_at_utc": "2026-07-28T14:46:39Z",
+    "asset_count": 10,
+    "all_assets_uploaded": true,
+    "manifest_bound_asset_count": 9,
+    "manifest_bound_asset_names_sizes_and_sha256_match": true,
+    "release_manifest_asset_post_publish_readback": {
+      "bytes": 16052,
+      "sha256": "2d9c51a2ef92972019fd77feaee3f46afee5dd9b9b475d41a3c68853ac4357b3"
+    },
+    "assets": [
+      {
+        "name": "ARTIFACT-MANIFEST.json",
+        "bytes": 3699,
+        "sha256": "1586bb529d1b7919d6ba7c1ac2654e26fbcb9ad05e65bbb9aa1b9481327fbf55"
+      },
+      {
+        "name": "pf07-linux-server-1.0.7.tar.gz",
+        "bytes": 8809450,
+        "sha256": "20fad16518b71c52c6e8cc0a824966ab7b19d447954da46af01b915c1ffcee41"
+      },
+      {
+        "name": "pf07-linux-x86_64-1.0.7.tar.gz",
+        "bytes": 8806291,
+        "sha256": "ed5fe0acf7b4f9c41be496c96da2fd1a70d91f58cfcfd603f47add896d12f10d"
+      },
+      {
+        "name": "pf07-macos-universal-1.0.7.zip",
+        "bytes": 8845617,
+        "sha256": "ea67b4e040b31edffbc47b5709259940ab9608430f8811dd8f2fe629887277f9"
+      },
+      {
+        "name": "PF07-PLATFORM-VALIDATION.json",
+        "bytes": 1855,
+        "sha256": "73c57cbc59af11686fa2fc569472564b3d0bb6c362233ac15677714228824e83"
+      },
+      {
+        "name": "PF07-RELEASE-INPUT.json",
+        "bytes": 3965,
+        "sha256": "71fa2fc2b375ec52a00676d642c4db975d6387895ddca73188d31d632d386f4a"
+      },
+      {
+        "name": "PF07-RELEASE-MANIFEST.json",
+        "bytes": 16052,
+        "sha256": "2d9c51a2ef92972019fd77feaee3f46afee5dd9b9b475d41a3c68853ac4357b3"
+      },
+      {
+        "name": "pf07-windows-kvm-test-kit-1.0.7.zip",
+        "bytes": 22394,
+        "sha256": "985de5cf49946e3486587807c8cf44db9834eff4f434ccd3ec08ed97e205b56e"
+      },
+      {
+        "name": "pf07-windows-x64-1.0.7.zip",
+        "bytes": 8865760,
+        "sha256": "b2aecb0b258661807900ebe6dd740b48ac3a8a5d2d10de97b46bd0c3c331b2d2"
+      },
+      {
+        "name": "SHA256SUMS.txt",
+        "bytes": 665,
+        "sha256": "4bf3e5aee03c72e243209a36516d83806a8ab11fbd8ef68dc3da892b8d417560"
+      }
+    ]
+  },
+  "release_manifest": {
+    "url": "https://github.com/Cetacean916/oddroom-woo-orderops/releases/download/pf07-v1.0.7/PF07-RELEASE-MANIFEST.json",
+    "bytes": 16052,
+    "sha256": "2d9c51a2ef92972019fd77feaee3f46afee5dd9b9b475d41a3c68853ac4357b3",
+    "snapshot_phase": "PRE_PUBLICATION",
+    "resolved_field": "independent_package_review.final_manifest_and_publish_decision",
+    "snapshot_value": "PENDING_SEPARATE_REVIEW",
+    "post_publish_value": "PASS",
+    "resolution_note": "The original manifest remains unchanged as a generation-time snapshot. This receipt records the later independent post-publish decision only."
+  },
+  "ci_readback": {
+    "run_url": "https://github.com/Cetacean916/oddroom-woo-orderops/actions/runs/30368556405",
+    "run_id": 30368556405,
+    "job_id": 90306080067,
+    "head_sha": "1b42e6aad9e4d64c6bab2dab70cf72895be2b4e4",
+    "conclusion": "success",
+    "canonical_artifact_id": 8691875628,
+    "canonical_artifact_expired": false
+  },
+  "independent_review": {
+    "role": "separate_read_only_agent",
+    "decision": "PASS",
+    "verified": [
+      "main and the annotated tag peel to the same commit",
+      "the release is public and not a draft or prerelease",
+      "the nine package and support assets bound by the release manifest match it",
+      "the release manifest asset separately matches its post-publish size and SHA-256 readback",
+      "the tagged-source CI run and canonical artifact succeeded",
+      "public repository, tag, release, evidence, and asset URLs are reachable"
+    ]
+  },
+  "platform_claim_boundary": {
+    "linux_local_1_0_7_controlled_update_and_stop": "OBSERVED_PASS",
+    "windows_native_1_0_7": "NOT_CLAIMED",
+    "windows_kvm_native_1_0_7": "NOT_CLAIMED",
+    "macos_native_1_0_7": "NOT_CLAIMED",
+    "linux_server_native_1_0_7": "NOT_CLAIMED"
+  },
+  "windows_kvm_temp_cleanup_advisory": {
+    "generated_directory_pattern": "%TEMP%\\PF07 KVM 한글 경로 <GUID>",
+    "automatic_cleanup_in_1_0_7": false,
+    "safe_cleanup": [
+      "Close programs opened from the generated test directory.",
+      "List matching directories and confirm the exact generated path.",
+      "Remove only that confirmed path with Remove-Item -LiteralPath '<CONFIRMED_PATH>' -Recurse -Force."
+    ],
+    "effect_on_release_integrity": "NONE"
+  },
+  "public_safety": {
+    "secrets_present": false,
+    "customer_data_present": false,
+    "local_absolute_paths_present": false,
+    "unmasked_remote_identifiers_present": false
+  }
+}
