@@ -109,6 +109,7 @@
       [copy.sourceAction, project.refinement.sourceUrl],
       [copy.releaseAction, project.refinement.releaseUrl],
       [copy.evidenceLabels?.[6], project.refinement.evidenceUrls?.[6]],
+      [copy.evidenceLabels?.[7], project.refinement.evidenceUrls?.[7]],
       [copy.mediaProofAction, "assets/media/pf07/execution-proof.json"],
     ].filter(([, url]) => Boolean(url)).map(([label, url]) => `<a href="${escape(url)}" target="_blank" rel="noopener"><span>${escape(label)}</span><b>${escape(copy.evidenceAction)}</b></a>`).join("");
     const laneStep = (items) => `<ol class="pf07-lane-steps">${items.map(([title, text], index) => `<li><span>${String(index + 1).padStart(2, "0")}</span><div><h4>${escape(title)}</h4><p>${escape(text)}</p></div></li>`).join("")}</ol>`;
