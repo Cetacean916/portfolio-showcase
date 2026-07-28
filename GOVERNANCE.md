@@ -15,7 +15,8 @@ Only public-facing static assets belong in this repository:
 - reviewed, network-free browser trials under `demos/`
 - bundled open-license fonts and their license notice
 - registration-safe portfolio images
-- approved PF01, PF02, PF03, PF04, and PF06 demonstration videos and reviewed posters
+- demonstration videos and posters intentionally referenced by the public
+  project manifest and covered by `ASSET-NOTICE.md`, including PF07
 - public metadata, license, and repository documentation
 
 Do not commit internal registration copy, validation reports, browser profiles,
@@ -31,7 +32,9 @@ Before every commit:
    unexpected binary files.
 3. Verify that all published media is intentional and covered by
    `ASSET-NOTICE.md`.
-4. Verify the static site locally at desktop and mobile widths.
+4. After the requested implementation is complete, inspect the actual static
+   site at desktop and mobile widths and run only the focused post-checks
+   needed for the changed surface.
 
 Before every public push:
 
